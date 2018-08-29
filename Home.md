@@ -8,6 +8,8 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 
 ## Final Projects
 
+[[Joseph's Proposal Example]]
+
 ## Proposed Projects
 
 *#* | Project                                           | # of interested individuals 
