@@ -1,6 +1,6 @@
 Welcome to the cs428_f2018 wiki!
 
-# CS 428 Winter 2018 Wiki
+# CS 428 Fall 2018 Wiki
 
 ## Introduction
 
