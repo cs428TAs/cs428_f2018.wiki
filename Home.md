@@ -16,6 +16,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 ----|---------------------------------------------------|----------------------------
 1   | [["Jackbox Games" like Game for Mobile Devices]]  | 1
 2   | [[Joseph's Proposal Example]]                     | 1
+2   | [[My Nifty Project]]                     | 1
 
 ### Instructions
 1. Create a new page from the wiki menu.<sup>1</sup>
@@ -26,12 +27,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 
 After the deadline for proposals are in, students will put their names on lists as a backers of projects, and will update the corresponding entry on the list below so it reflects the correct number of backers.
 
-### Links to Proposed Projects
 
-
-*#* | Project                                           | # of interested individuals 
-----|---------------------------------------------------|----------------------------
-1   | [["Jackbox Games" like Game for Mobile Devices]]                     | 1
 
 
 
