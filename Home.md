@@ -15,8 +15,9 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 *#* | Project                                           | # of interested individuals 
 ----|---------------------------------------------------|----------------------------
 1   | [["Jackbox Games" like Game for Mobile Devices]]  | 1
-2   | [[Joseph's Proposal Example]]                     | 1
-3   | [[My Nifty Project]]                              | 1
+2   | [[Mindful Technology Usage Coach]]                | 1
+3   | [[Joseph's Proposal Example]]                     | 1
+4   | [[My Nifty Project]]                              | 1
 
 
 ### Instructions
