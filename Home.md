@@ -31,22 +31,8 @@ After the deadline for proposals are in, students will put their names on lists 
 
 *#* | Project                                           | # of interested individuals 
 ----|---------------------------------------------------|----------------------------
-1   | [[Mobile Device Laser Tag]]                       | 6
-2   | [[Web Bots (LinkedIn, Instagram, Auction Sniping, etc.) Using Nodejs, Headless Chrome, AWS, React, iOS, and Android Apps]] | 11
-3   | [[VR Tower Defense Game Built in Unreal Engine 4 for HTC Vive]] | 11
-4   | [[iMessage Like Features for Android]] | 7
-5   | [[Scavenger Hunt App]]                            | 5
-6   | [[VR Physics Sandbox Game]]             | 10
-7   | [[Slyncy]] | 6
-8   | [[App using the popular cryptocurrency Ethereum that has an API for building Blockchain apps]] | 5
-9   | [[Journal App]] | 12
-10  | [[Budget projection web app]] | 9
-11  | [[Instagram Clone – A new kind of social media]] | 7
-12  | [[JackBox Like Games via android phones]]  | 23
-13  | [[Language learning app]]  | 6
-14  | [[A Friendly Book Recommendation Application ]] | 6
-15  | [[Top Down Shooter]] | 12
-16  | [[Online Join Anytime Game with WebSockets like agar.io]] | 6
+1   | [["Jackbox Games" like Game for Mobile Devices]]                     | 1
+
 
 
 Notes
