@@ -19,7 +19,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 3   | [[Joseph's Proposal Example]]                     | 1
 4   | [[My Nifty Project]]                              | 1
 5   | [[Peer to Peer Mail Service]]                     | 1
-6   | [[Wacky-"compete-for-second"-multiplayer-game]]   | 1
+6   | [[Wacky "compete for second" multiplayer game]]     | 1
 
 ### Instructions
 1. Create a new page from the wiki menu.<sup>1</sup>
