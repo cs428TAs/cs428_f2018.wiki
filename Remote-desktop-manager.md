@@ -20,7 +20,7 @@ There are two main goals that I'd like to achieve with this program.
 ## Interested Individuals
 
 1. Andrew Gill
-2.
+2. Tyler Mercer
 3.
 4.
 5.
