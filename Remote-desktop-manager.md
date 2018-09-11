@@ -6,7 +6,7 @@ There are two main goals that I'd like to achieve with this program.
 
 1.  Achieve a way to nicely organize computers into labs and server chassis perhaps in grids that look something like this.
 
-(Image coming soon).
+![Example](https://raw.githubusercontent.com/abgill/projwiki/master/labexample.png)
 
 2.  Create a tabbed interface for when you have multiple RDP sessions open (Think like Chrome's tabbed interface).
 
