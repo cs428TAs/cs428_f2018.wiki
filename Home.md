@@ -21,6 +21,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 5   | [[Peer to Peer Mail Service]]                           | 1
 6   | [[Wacky compete-for-second-place multiplayer game]]     | 1
 7   | [[Remote desktop manager]]                              | 1
+8   | [[Social Media for Family Events]]                      | 1
 
 ### Instructions
 1. Create a new page from the wiki menu.<sup>1</sup>
