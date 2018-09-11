@@ -17,3 +17,4 @@ Race between various shops to gather items for an outfit. Once your outfit is co
 ## Interested Individuals
 
 1. Benjamin Worlton
+2. Abram Beazer
