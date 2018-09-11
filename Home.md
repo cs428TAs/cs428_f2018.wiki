@@ -18,6 +18,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 2   | [[Mindful Technology Usage Coach]]                | 1
 3   | [[Joseph's Proposal Example]]                     | 1
 4   | [[My Nifty Project]]                              | 1
+5   | [[Peer to Peer Mail Service]]                     | 1
 
 
 ### Instructions
