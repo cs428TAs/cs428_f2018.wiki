@@ -11,8 +11,8 @@ There are two main goals that I'd like to achieve with this program.
 2.  Create a tabbed interface for when you have multiple RDP sessions open (Think like Chrome's tabbed interface).
 
 
-## Technology Used
-*C#
+## Potential Technology Used
+**C#
 *WPF
 *RDP
 
