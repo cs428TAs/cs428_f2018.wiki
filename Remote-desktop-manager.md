@@ -12,9 +12,9 @@ There are two main goals that I'd like to achieve with this program.
 
 
 ## Potential Technology Used
-**C#
-*WPF
-*RDP
+* C#
+* WPF
+* RDP
 
 
 
