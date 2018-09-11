@@ -4,7 +4,7 @@ Right now I'm working as a sysadmin who manages 300+ machines.  A large number o
 
 There are two main goals that I'd like to achieve with this program.
 
-1.  Achieve a way to nicely organize computers into labs and server chassis perhaps in grids that look something like this.
+1.  Achieve a way to nicely organize computers into labs and server chassis, perhaps in grids that look something like this.
 
 ![Example](https://raw.githubusercontent.com/abgill/projwiki/master/labexample.png)
 
@@ -15,8 +15,6 @@ There are two main goals that I'd like to achieve with this program.
 * C#
 * WPF
 * RDP
-
-
 
 
 ## Interested Individuals
