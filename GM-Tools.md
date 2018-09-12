@@ -1,6 +1,14 @@
 I propose that we build a better tool for Game Masters to use while playing tabletop role playing games.
 
-The tools should be a single page application that features tools that can be selected to view at once. Some of these tools could be character sheets; a wiki/note area; monster, item, and spell lookup; shop generator; and initiative tracker.
+## The Problem
+
+There are many tools that are already out there for GMs, but most are paid or have limited features. This forces the GM to constantly jump between tabs in a browsers.
+
+## The Solution
+
+Create a single page application that contains a collection of tools that a GM wants to use. Which tools appear would be configurable by the user and all plug into a single interface.
+
+Some proposed tools to be in the application include character sheets; a wiki/note area; monster, item, and spell lookup; shop generator; and initiative tracker.
 
 ![Dungeons and Dragons](http://dnd.wizards.com/sites/all/themes/dx/img/interface/page-end.png)
 
