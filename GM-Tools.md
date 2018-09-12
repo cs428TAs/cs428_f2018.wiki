@@ -8,7 +8,7 @@ There are many tools that are already out there for GMs, but most are paid or ha
 
 Create a single page application that contains a collection of tools that a GM wants to use. Which tools appear would be configurable by the user and all plug into a single interface.
 
-Some proposed tools to be in the application include character sheets; a wiki/note area; monster, item, and spell lookup; shop generator; and initiative tracker.
+Some proposed tools to be in the application include character sheets; a wiki/note area; monster, item, and spell lookup; shop generator; and initiative tracker. Most of these tools will be geared toward D&D 5e, but could be extensible to other systems.
 
 ![Dungeons and Dragons](http://dnd.wizards.com/sites/all/themes/dx/img/interface/page-end.png)
 
