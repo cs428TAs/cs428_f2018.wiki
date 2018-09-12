@@ -1,5 +1,3 @@
-# PropOwner
-
 ## The Problem: 
 Managing a property is expensive and time consuming for DIY Property Owners; furthermore, finding and retaining clients at a low cost is time consuming for Vendors.
 
