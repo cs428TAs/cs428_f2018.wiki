@@ -22,8 +22,9 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 6   | [[Social Media for Family Events]]                      | 1
 7   | [[PropOwner]]                                           | 5
 8   | [[GM Tools]]                                            | 1
-9   | [[Joseph's Proposal Example]]                           | 1
-10  | [[My Nifty Project]]                                    | 1
+9   | [[Puzzle RPG Prototype]]                                | 1
+10  | [[Joseph's Proposal Example]]                           | 1
+11  | [[My Nifty Project]]                                    | 1
 
 ### Instructions
 1. Create a new page from the wiki menu.<sup>1</sup>
