@@ -14,17 +14,18 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 
 *#* | Project                                                 | # of interested individuals 
 ----|---------------------------------------------------------|----------------------------
-1   | [["Jackbox Games" like Game for Mobile Devices]]        | 1
-2   | [[Mindful Technology Usage Coach]]                      | 1
-3   | [[Peer to Peer Mail Service]]                           | 1
-4   | [[Wacky compete-for-second-place multiplayer game]]     | 3
-5   | [[Remote desktop manager]]                              | 2
-6   | [[Social Media for Family Events]]                      | 1
-7   | [[PropOwner]]                                           | 5
-8   | [[GM Tools]]                                            | 1
-9   | [[Puzzle RPG Prototype]]                                | 1
-10  | [[Joseph's Proposal Example]]                           | 1
-11  | [[My Nifty Project]]                                    | 1
+1   | [[Joseph's Proposal Example]]                           | 1
+2   | [[My Nifty Project]]                                    | 1
+3   | [["Jackbox Games" like Game for Mobile Devices]]        | 1
+4   | [[Mindful Technology Usage Coach]]                      | 1
+5   | [[Peer to Peer Mail Service]]                           | 1
+6   | [[Wacky compete-for-second-place multiplayer game]]     | 3
+7   | [[Remote desktop manager]]                              | 2
+8   | [[Social Media for Family Events]]                      | 1
+9   | [[PropOwner]]                                           | 5
+10  | [[GM Tools]]                                            | 1
+11  | [[Puzzle RPG Prototype]]                                | 1
+
 
 ### Instructions
 1. Create a new page from the wiki menu.<sup>1</sup>
