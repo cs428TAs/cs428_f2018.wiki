@@ -1,0 +1,21 @@
+# PropOwner
+
+## The Problem: 
+Managing a property is expensive and time consuming for DIY Property Owners; furthermore, finding and retaining clients at a low cost is time consuming for Vendors.
+
+## The Solution: 
+For DIY Property Owners who suffer from expensive and time consuming Property Management, the Prop Owner mobile app is a SaaS product that reduces cost and simplifies managing your property. Unlike current freemium app alternatives, our solution connects owners to our Network of trusted of vendors and knowledge base of professional Property Managers. 
+
+## Technologies:
+- Google Flutter: cross mobile development for Android and IOS learn more at this link https://flutter.io/ 
+- Google Firestore no SQL DB learn more at this link https://firebase.google.com/
+
+### Interested Individuals
+- Brandon Derbidge
+- Austin Hwang
+- Autumn Chapman
+- Ileana Heaton
+- Ali Harrison
+
+#### Disclaimer:
+This is an actual business idea I'm working on with some friends; therefore, no equity or ownership will be offered for working on this project. However, I do want to enter this idea into the app competitions here at BYU and will split any winnings that come from the competition with the members of the team. 
