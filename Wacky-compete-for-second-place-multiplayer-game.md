@@ -18,3 +18,4 @@ Race between various shops to gather items for an outfit. Once your outfit is co
 
 1. Benjamin Worlton
 2. Abram Beazer
+3. Kyle March
