@@ -11,3 +11,4 @@ Open to whatever. It will likely be a web app built from React Native with some 
 1. Jeremy Keith
 2. Xander Moffatt
 3. Robert Hanna
+4. Max Bassett
