@@ -22,7 +22,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 6   | [[Wacky compete-for-second-place multiplayer game]]     | 3
 7   | [[Remote desktop manager]]                              | 2
 8   | [[Social Media for Family Events]]                      | 2
-9   | [[PropOwner]]                                           | 6
+9   | [[PropOwner]]                                           | 7
 10  | [[GM Tools]]                                            | 1
 11  | [[Puzzle RPG Prototype]]                                | 1
 12  | [[ParkME: BYU's parking mitigation]]                    | 4
