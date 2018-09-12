@@ -19,7 +19,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 3   | [[Joseph's Proposal Example]]                           | 1
 4   | [[My Nifty Project]]                                    | 1
 5   | [[Peer to Peer Mail Service]]                           | 1
-6   | [[Wacky compete-for-second-place multiplayer game]]     | 2
+6   | [[Wacky compete-for-second-place multiplayer game]]     | 3
 7   | [[Remote desktop manager]]                              | 2
 8   | [[Social Media for Family Events]]                      | 1
 9   | [[PropOwner]]                                           | 5
