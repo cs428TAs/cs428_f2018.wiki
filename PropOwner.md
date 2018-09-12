@@ -6,7 +6,8 @@ For DIY Property Owners who suffer from expensive and time consuming Property Ma
 
 ## Technologies:
 - Google Flutter: cross mobile development for Android, fuchsia, and IOS learn more at this link https://flutter.io/ 
-- Google Firestore no SQL DB learn more at this link https://firebase.google.com/
+- Dart
+- Google Firestore: noSQL DB learn more at this link https://firebase.google.com/
 - Typescript 
 - Vue.js 
 - SaaS
