@@ -33,6 +33,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 17  | [[iLife]]                                               | 1
 18  | [[Pile: A Self Organizing Notes App]]                   | 4
 19  | [[2D Map Creator with Vision Impediments]]              | 1
+20  | [[Havenly]]                                             | 1
 
 
 ### Instructions
