@@ -20,7 +20,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 4   | [[Mindful Technology Usage Coach]]                      | 1
 5   | [[Peer to Peer Mail Service]]                           | 1
 6   | [[Wacky compete-for-second-place multiplayer game]]     | 4
-7   | [[Remote desktop manager]]                              | 2
+7   | [[Remote desktop manager]]                              | 3
 8   | [[Social Media for Family Events]]                      | 2
 9   | [[PropOwner]]                                           | 7
 10  | [[GM Tools]]                                            | 2
