@@ -4,7 +4,7 @@ The idea for the application was developed by one of the international directors
 
 Due to intellectual property restrictions, this group cannot have more members and is closed with approval from Professor Webster.
 
-However, if you are interested in learning more about the project or possibly joining the team, feel free to ask questions at dustin_watkins@databased.tech.
+However, if you are interested in learning more about the project or joining the team, feel free to ask questions at dustin_watkins@databased.tech.
 
 ## Technologies
 * Typescript
