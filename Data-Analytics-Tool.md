@@ -1,6 +1,6 @@
 A high-level summary of the project is a web based application that displays data analytics information for sales organizations that use a CRM (like Salesforce) to track their data. The idea for the application was developed by one of the international directors of sales from Qualtrics. We are basically building a software around the ideas that made him a millionaire and he is funding the work personally.
 
-Due to intellectual property restrictions this group cannot have more members and is closed with approval from Professor Webster
+Due to intellectual property restrictions this group cannot have more members and is closed with approval from Professor Webster.
 
 ## Participating Individuals (Closed)
 
