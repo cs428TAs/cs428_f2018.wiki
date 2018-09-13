@@ -5,6 +5,7 @@ Due to intellectual property restrictions, this group cannot have more members a
 
 ## Technologies
 * Typescript
+* Node
 * React
 * APEX
 * PSQL
