@@ -11,6 +11,7 @@ However, if you are interested in learning more about the project or joining the
 * Node
 * React
 * APEX
+* AWS
 * PSQL
 
 ## Participating Individuals (Closed)
