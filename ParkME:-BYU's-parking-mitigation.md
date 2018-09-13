@@ -14,3 +14,4 @@ Open to whatever. It will likely be a web app built from React Native with some 
 4. Max Bassett
 5. Kyle March
 6. Justin Egbert
+7. Jared Haviland
