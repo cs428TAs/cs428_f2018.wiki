@@ -11,3 +11,4 @@ The app will be made in **Unity** to make it easier to develop for both Android 
 ## Interested Individuals
 
 1. Eric Holm
+2. Jonah Henderson
