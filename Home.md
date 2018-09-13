@@ -34,6 +34,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 18  | [[Pile: A Self Organizing Notes App]]                   | 5
 19  | [[2D Map Creator with Vision Impediments]]              | 1
 20  | [[Havenly]]                                             | 1
+21  | [[Collaborative IDE]]                                   | 1
 
 
 ### Instructions
