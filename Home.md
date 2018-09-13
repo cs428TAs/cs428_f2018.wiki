@@ -21,7 +21,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 5   | [[Peer to Peer Mail Service]]                           | 1
 6   | [[Wacky compete-for-second-place multiplayer game]]     | 4
 7   | [[Remote desktop manager]]                              | 3
-8   | [[Social Media for Family Events]]                      | 2
+8   | [[Social Media for Family Events]]                      | 3
 9   | [[PropOwner]]                                           | 7
 10  | [[GM Tools]]                                            | 2
 11  | [[Puzzle RPG Prototype]]                                | 1
