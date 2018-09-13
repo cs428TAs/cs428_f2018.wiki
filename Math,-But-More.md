@@ -4,7 +4,7 @@ for example:
 addition and subtraction can but used on images.
 physics! sound wave manipulation! statistics! Fractals! So many things that never come to the ears of elementary schoolers because their teachers simply don't know.
 
-![Math, But More](https://png.pngtree.com/element_origin_min_pic/16/09/13/1957d7e8647493b.jpg)
+![Math, But More](http://f3y.com/wp-content/uploads/2010/11/kids-spell-math.jpg)
 
 ## Interested Individuals
 
