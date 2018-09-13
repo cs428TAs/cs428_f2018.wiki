@@ -1,4 +1,4 @@
-The idea is to make a 2D Unity app with relatively simple pixel graphics similar to the old Tamagotchi pet toys. Users would need to take care of their own pixel style pet through various stages of life. They would earn experience or food for the pet by playing various multiplayer games with with their friends.
+The idea is to make a 2D Unity app with relatively simple pixel graphics similar to the old Tamagotchi pet toys. Users would need to take care of their own pixel style pet through various stages of life. They would earn experience or food for the pet by playing various simple multiplayer games with with their friends.
 
 Another idea i'd like to implement is an evolution system for the pets where the different foods fed to the pet would affect what it evolves into. For example, feeding a baby pet lettuce would make it a rabbit or feeding it meat could turn it into a wolf/dog.
 
