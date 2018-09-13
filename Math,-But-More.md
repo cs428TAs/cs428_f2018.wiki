@@ -9,5 +9,5 @@ physics! sound wave manipulation! statistics! Fractals! So many things that neve
 ## Interested Individuals
 
 1. Beka Hill
-2. Fin Jameson
+2. Finn Jameson
 3. Brandon 
