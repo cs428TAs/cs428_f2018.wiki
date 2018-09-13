@@ -30,7 +30,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 14  | [[Text Generation Playground]]                          | 1
 15  | [[LifeTracker]]                                         | 8
 16  | [[Data Analytics Tool]]                                 | 3 Closed w/ Approval
-17  | [[iLife]]                                               | 1
+17  | [[iLife]]                                               | 2
 18  | [[Pile: A Self Organizing Notes App]]                   | 5
 19  | [[2D Map Creator with Vision Impediments]]              | 1
 20  | [[Havenly]]                                             | 1
