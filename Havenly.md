@@ -11,4 +11,4 @@ We have already created a beta version of the app on IOS, but there are a lot mo
 To see more information on us we have a simple website up at http://havenlyhealth.com/ and our facebook page is https://www.facebook.com/havenlyhealth/.
 
 # Interested Individuals
-Clayton Kingsbury
+1. Clayton Kingsbury
