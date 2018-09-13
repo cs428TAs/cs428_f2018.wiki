@@ -35,7 +35,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 19  | [[2D Map Creator with Vision Impediments]]              | 1
 20  | [[Havenly]]                                             | 1
 21  | [[Collaborative IDE]]                                   | 1
-22  | [[Multiplayer Tamagotchi style Unity app]]              | 1
+22  | [[Multiplayer Tamagotchi style Unity app]]              | 2
 
 
 ### Instructions
