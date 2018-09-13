@@ -3,7 +3,7 @@ A high-level summary of the project is a web-based application that displays dat
 
 Due to intellectual property restrictions, this group cannot have more members and is closed with approval from Professor Webster.
 
-# Technologies
+## Technologies
 * Typescript
 * React
 * APEX
