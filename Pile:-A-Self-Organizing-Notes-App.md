@@ -13,3 +13,4 @@ This project is doable by the end of the semester. If there's ever been a time t
 
 1. Justin Egbert
 2. Benjamin Davis
+3. Jared Haviland
