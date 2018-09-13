@@ -30,6 +30,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 14  | [[Text Generation Playground]]                          | 1
 15  | [[LifeTracker]]                                         | 7
 16  | [[Data Analytics Tool]]                                 | 3 Closed w/ Approval
+17  | [[iLife]]                                               | 1
 
 
 ### Instructions
