@@ -17,3 +17,4 @@ This project is doable by the end of the semester. If there's ever been a time t
 4. Stephanie Brown
 5. Clayton Kingsbury
 6. Ileana Heaton
+7. Andrew Gill
