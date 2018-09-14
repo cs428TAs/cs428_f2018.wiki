@@ -1,0 +1,8 @@
+### Build a game or games in Python.
+Since this is a learning experience, I think it would be fun to just rebuild some game that already exists to learn how to do it. (And that way, not as much time is spent writing the story or coming up with something new).
+
+Take this [Mario level 1 in Python](https://www.youtube.com/watch?v=HBbzYKMfx5Y) example for instance. Other larger scale games have been built in Python as well, like [Unity of Command](https://unityofcommand.net/).
+
+If one small game seems "too easy", I think it would be fun to build a whole arcade in one program. Using a menu to select the game, then build each arcade-style game.
+
+Either that or build one larger game (For example, building many mario levels and the overworld). Maybe an RPG like [this one built in Python](https://www.youtube.com/watch?v=MkZXaDQfTSo)
