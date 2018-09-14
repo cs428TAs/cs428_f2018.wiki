@@ -36,7 +36,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 20  | [[Havenly]]                                             | 1
 21  | [[Collaborative IDE]]                                   | 1
 22  | [[Multiplayer Tamagotchi style Unity app]]              | 2
-23  | [[Math, But More]]                                      | 3
+23  | [[Math, But More]]                                      | 4
 
 
 ### Instructions
