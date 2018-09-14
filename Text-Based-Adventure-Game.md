@@ -7,6 +7,7 @@ Features:
 * Quests
 * Exploration
 * Massive map made possible by dynamically generated "wilderness" area
+* Open world
 
 ## Interested Individuals
 
