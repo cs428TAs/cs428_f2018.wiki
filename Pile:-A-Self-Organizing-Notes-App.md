@@ -20,4 +20,3 @@ This project is doable by the end of the semester. If there's ever been a time t
 7. Andrew Gill
 8. Nelson Whitney
 9. Sam Beckett
-10. Pauline Caussé
