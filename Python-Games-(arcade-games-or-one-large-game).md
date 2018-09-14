@@ -6,3 +6,8 @@ Take this [Mario level 1 in Python](https://www.youtube.com/watch?v=HBbzYKMfx5Y)
 If one small game seems "too easy", I think it would be fun to build a whole arcade in one program. Using a menu to select the game, then build each arcade-style game.
 
 Either that or build one larger game (For example, building many mario levels and the overworld). Maybe an RPG like [this one built in Python](https://www.youtube.com/watch?v=MkZXaDQfTSo)
+
+## Interested Individuals
+
+1. Stephen Cowley
+2. ...
