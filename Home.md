@@ -40,6 +40,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 24  | [[Employee Sorter: CLC Painting Proposal Project]]      | 4
 25  | [[Python Games (arcade games or one large game)]]       | 1
 26  | [[Heart Rate/Sleep Analysis Library]]                   | 1
+26  | [[Text Based Adventure Game]]                           | 1
 
 ### Instructions
 1. Create a new page from the wiki menu.<sup>1</sup>
