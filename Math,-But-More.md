@@ -13,3 +13,4 @@ physics! sound wave manipulation! statistics! Fractals! So many things that neve
 3. Brandon 
 4. Jacob Easley
 5. Kyle March
+6. Autumn Chapman
