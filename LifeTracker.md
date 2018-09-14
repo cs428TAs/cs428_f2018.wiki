@@ -11,3 +11,4 @@ LifeTracker is an app (we will code in Java for Android) that tracks life purcha
 7. Brandon Patrick
 8. Shawn Li
 9. Pauline Caussé
+10. Autumn Chapman
