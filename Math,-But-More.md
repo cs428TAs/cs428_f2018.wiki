@@ -11,3 +11,4 @@ physics! sound wave manipulation! statistics! Fractals! So many things that neve
 1. Beka Hill
 2. Finn Jameson
 3. Brandon 
+4. Jacob Easley
