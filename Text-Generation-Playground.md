@@ -13,3 +13,4 @@ The basic ideas are fairly simple, but there's more than enough room to make it 
 ## Interested Individuals
 
 1. Jonah Henderson
+2. Stephen Cowley
