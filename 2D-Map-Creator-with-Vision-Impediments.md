@@ -15,3 +15,4 @@ The group can decide on which platform to implement this, but a WebGL framework,
 ## Interested Individuals
 
 1. Jacob Easley
+2. Stephen Cowley
