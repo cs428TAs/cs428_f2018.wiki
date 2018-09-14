@@ -20,3 +20,4 @@ Race between various shops to gather items for an outfit. Once your outfit is co
 2. Abram Beazer
 3. Kyle March
 4. Jared Haviland
+5. Tyler Mercer
