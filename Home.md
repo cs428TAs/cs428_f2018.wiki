@@ -37,7 +37,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 21  | [[Collaborative IDE]]                                   | 1
 22  | [[Multiplayer Tamagotchi style Unity app]]              | 2
 23  | [[Math, But More]]                                      | 4
-24  | [[Employee Sorter: CLC Painting Proposal Project]]      | 1
+24  | [[Employee Sorter: CLC Painting Proposal Project]]      | 2
 
 
 ### Instructions
