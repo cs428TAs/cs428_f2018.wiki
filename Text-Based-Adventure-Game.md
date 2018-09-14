@@ -1,0 +1,13 @@
+If you've ever played Zork or similar games, I'd like to recreate that style of game, but on a slightly larger scale.  Most likely single player, but multi-player is not out of the realm of possibility.
+
+Features:
+* Unique and interesting guilds/Classes
+* Skills and spells
+* Combat
+* Quests
+* Exploration
+* Massive map made possible by dynamically generated "wilderness" area
+
+## Interested Individuals
+
+1. Connor Hewitt
