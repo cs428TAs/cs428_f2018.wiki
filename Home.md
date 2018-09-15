@@ -26,7 +26,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 10  | [[GM Tools]]                                            | 2
 11  | [[Game: Puzzle RPG Prototype]]                          | 4
 12  | [[ParkME: BYU's parking mitigation]]                    | 10
-13  | [[TrashTalk (Website for a startup)]]                   | 3
+13  | [[TrashTalk (Website for a startup)]]                   | 4
 14  | [[Text Generation Playground]]                          | 2
 15  | [[LifeTracker]]                                         | 10
 16  | [[Data Analytics Tool]]                                 | 3 Closed w/ Approval
