@@ -26,3 +26,4 @@ That's the basic idea! Obviously the specifics regarding gameplay and developmen
 
 ## Interested Individuals
 1. Abram Beazer
+2. Michael Gardner
