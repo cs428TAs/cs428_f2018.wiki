@@ -18,3 +18,4 @@ Open to whatever. It will likely be a web app built from React Native with some 
 8. Stephanie Brown
 9. Clayton Kingsbury
 10. Ileana Heaton
+11. Finn Jameson
