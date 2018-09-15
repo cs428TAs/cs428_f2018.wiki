@@ -22,5 +22,5 @@ There are two main goals that I'd like to achieve with this program.
 1. Andrew Gill
 2. Tyler Mercer
 3. Sam Beckett
-4.
+4. Charlie Oliverson
 5.
