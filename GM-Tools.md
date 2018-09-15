@@ -16,3 +16,4 @@ Some proposed tools to be in the application include character sheets; a wiki/no
 
 1. Curtis Oakley
 2. Jonah Henderson
+3. Sam Litster
