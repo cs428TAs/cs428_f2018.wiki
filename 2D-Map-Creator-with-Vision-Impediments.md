@@ -17,3 +17,4 @@ The group can decide on which platform to implement this, but a WebGL framework,
 1. Jacob Easley
 2. Stephen Cowley
 3. Tyler Mercer
+4. Charlie Oliverson
