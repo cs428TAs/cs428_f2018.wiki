@@ -12,3 +12,4 @@ The app will be made in **Unity** to make it easier to develop for both Android 
 
 1. Eric Holm
 2. Jonah Henderson
+3. Maxwell Clemens
