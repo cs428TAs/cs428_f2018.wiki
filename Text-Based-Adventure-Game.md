@@ -12,3 +12,4 @@ Features:
 ## Interested Individuals
 
 1. Connor Hewitt
+2. Finn Jameson
