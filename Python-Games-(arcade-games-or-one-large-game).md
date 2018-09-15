@@ -12,4 +12,5 @@ Either that or build one larger game (For example, building many mario levels an
 ## Interested Individuals
 
 1. Stephen Cowley
-2. ...
+2. Eric Holm
+3. ...
