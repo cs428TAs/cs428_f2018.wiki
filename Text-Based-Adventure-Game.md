@@ -13,3 +13,4 @@ Features:
 
 1. Connor Hewitt
 2. Finn Jameson
+3. Jonah Henderson
