@@ -13,3 +13,4 @@ To see more information on us we have a simple website up at http://havenlyhealt
 # Interested Individuals
 1. Clayton Kingsbury
 2. Stephanie Brown
+3. Jacob Huffaker
