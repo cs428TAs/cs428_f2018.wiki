@@ -13,3 +13,4 @@ Will allow people to share stories, photos, and other memories of family events 
 3. Jay Davis
 4. Tanner Cranor
 5. Dillon Astin
+6. Jordan Ferrell
