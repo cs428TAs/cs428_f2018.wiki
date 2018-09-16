@@ -15,3 +15,4 @@ Features:
 2. Finn Jameson
 3. Jonah Henderson
 4. Tyler Brady
+5. Jacob Huffaker
