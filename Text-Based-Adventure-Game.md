@@ -16,3 +16,4 @@ Features:
 3. Jonah Henderson
 4. Tyler Brady
 5. Jacob Huffaker
+6. Dillon Astin
