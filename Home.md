@@ -17,7 +17,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 1   | [[Joseph's Proposal Example]]                           | 1
 2   | [[My Nifty Project]]                                    | 1
 3   | [["Jackbox Games" like Game for Mobile Devices]]        | 1
-4   | [[Mindful Technology Usage Coach]]                      | 2
+4   | [[Mindful Technology Usage Coach]]                      | 3
 5   | [[Peer to Peer Mail Service]]                           | 1
 6   | [[Wacky compete-for-second-place multiplayer game]]     | 8
 7   | [[Remote desktop manager]]                              | 4
