@@ -21,7 +21,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 5   | [[Peer to Peer Mail Service]]                           | 1
 6   | [[Wacky compete-for-second-place multiplayer game]]     | 8
 7   | [[Remote desktop manager]]                              | 4
-8   | [[Social Media for Family Events]]                      | 5
+8   | [[Social Media for Family Events]]                      | 7
 9   | [[PropOwner]]                                           | 8
 10  | [[GM Tools]]                                            | 4
 11  | [[Game: Puzzle RPG Prototype]]                          | 5
@@ -37,8 +37,8 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 21  | [[Collaborative IDE]]                                   | 1
 22  | [[Multiplayer Tamagotchi style Unity app]]              | 5
 23  | [[Math, But More]]                                      | 6
-24  | [[Employee Sorter: CLC Painting Proposal Project]]      | 6
-25  | [[Python Games (arcade games or one large game)]]       | 5
+24  | [[Employee Sorter: CLC Painting Proposal Project]]      | 7
+25  | [[Python Games (arcade games or one large game)]]       | 6
 26  | [[Heart Rate/Sleep Analysis Library]]                   | 1
 26  | [[Text Based Adventure Game]]                           | 6
 
