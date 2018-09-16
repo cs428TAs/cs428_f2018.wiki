@@ -13,4 +13,4 @@ Either that or build one larger game (For example, building many mario levels an
 
 1. Stephen Cowley
 2. Eric Holm
-3. ...
+3. Jacob Huffaker
