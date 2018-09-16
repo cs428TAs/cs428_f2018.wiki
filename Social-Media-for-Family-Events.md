@@ -12,4 +12,4 @@ Will allow people to share stories, photos, and other memories of family events 
 2. Andrew Olson
 3. Jay Davis
 4. Tanner Cranor
-5. 
+5. Dillon Astin
