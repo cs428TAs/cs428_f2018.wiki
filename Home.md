@@ -24,7 +24,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 8   | [[Social Media for Family Events]]                      | 3
 9   | [[PropOwner]]                                           | 7
 10  | [[GM Tools]]                                            | 4
-11  | [[Game: Puzzle RPG Prototype]]                          | 4
+11  | [[Game: Puzzle RPG Prototype]]                          | 5
 12  | [[ParkME: BYU's parking mitigation]]                    | 12
 13  | [[TrashTalk (Website for a startup)]]                   | 4
 14  | [[Text Generation Playground]]                          | 2
