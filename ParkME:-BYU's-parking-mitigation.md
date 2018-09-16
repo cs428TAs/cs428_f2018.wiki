@@ -19,3 +19,4 @@ Open to whatever. It will likely be a web app built from React Native with some 
 9. Clayton Kingsbury
 10. Ileana Heaton
 11. Finn Jameson
+12. Tyler Brady
