@@ -23,3 +23,4 @@ The user could then set goals (e.g. open Facebook Messenger only once every half
 2. Michael Gardner
 3. Justin Brunner
 4. Jacob Huffaker
+5. Brandon Fry
