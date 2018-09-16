@@ -33,7 +33,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 17  | [[iLife]]                                               | 2
 18  | [[Pile: A Self Organizing Notes App]]                   | 12
 19  | [[2D Map Creator with Vision Impediments]]              | 5
-20  | [[Havenly]]                                             | 2
+20  | [[Havenly]]                                             | 3
 21  | [[Collaborative IDE]]                                   | 1
 22  | [[Multiplayer Tamagotchi style Unity app]]              | 4
 23  | [[Math, But More]]                                      | 6
