@@ -14,3 +14,4 @@ To see more information on us we have a simple website up at http://havenlyhealt
 1. Clayton Kingsbury
 2. Stephanie Brown
 3. Jacob Huffaker
+4. Brandon Fry
