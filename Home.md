@@ -35,7 +35,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 19  | [[2D Map Creator with Vision Impediments]]              | 5
 20  | [[Havenly]]                                             | 3
 21  | [[Collaborative IDE]]                                   | 1
-22  | [[Multiplayer Tamagotchi style Unity app]]              | 4
+22  | [[Multiplayer Tamagotchi style Unity app]]              | 5
 23  | [[Math, But More]]                                      | 6
 24  | [[Employee Sorter: CLC Painting Proposal Project]]      | 4
 25  | [[Python Games (arcade games or one large game)]]       | 2
