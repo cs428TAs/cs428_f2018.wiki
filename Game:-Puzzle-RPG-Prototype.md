@@ -28,5 +28,6 @@ That's the basic idea! Obviously the specifics regarding gameplay and developmen
 1. Abram Beazer
 2. Michael Gardner
 3. Maxwell Clemens
-4. Garrett Wilhelm
-5. Jacob Huffaker
+4. Justin Brunner
+5. Garrett Wilhelm
+6. Jacob Huffaker
