@@ -31,16 +31,16 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 15  | [[LifeTracker]]                                         | 11
 16  | [[Data Analytics Tool]]                                 | 3 Closed w/ Approval
 17  | [[iLife]]                                               | 3
-18  | [[Pile: A Self Organizing Notes App]]                   | 14
+18  | [[Pile: A Self Organizing Notes App]]                   | 15
 19  | [[2D Map Creator with Vision Impediments]]              | 5
 20  | [[Havenly]]                                             | 3
 21  | [[Collaborative IDE]]                                   | 1
 22  | [[Multiplayer Tamagotchi style Unity app]]              | 5
 23  | [[Math, But More]]                                      | 6
 24  | [[Employee Sorter: CLC Painting Proposal Project]]      | 7
-25  | [[Python Games (arcade games or one large game)]]       | 6
+25  | [[Python Games (arcade games or one large game)]]       | 7
 26  | [[Heart Rate/Sleep Analysis Library]]                   | 1
-26  | [[Text Based Adventure Game]]                           | 6
+26  | [[Text Based Adventure Game]]                           | 7
 
 ### Instructions
 1. Create a new page from the wiki menu.<sup>1</sup>
