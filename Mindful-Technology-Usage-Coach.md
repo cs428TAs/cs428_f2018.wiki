@@ -21,4 +21,5 @@ The user could then set goals (e.g. open Facebook Messenger only once every half
 
 1. Tyler Mercer
 2. Michael Gardner
-3. Jacob Huffaker
+3. Justin Brunner
+4. Jacob Huffaker
