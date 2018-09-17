@@ -15,7 +15,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 *#* | Project                                                 | # of interested individuals 
 ----|---------------------------------------------------------|----------------------------
 3   | [["Jackbox Games" like Game for Mobile Devices]]        | 1
-4   | [[Mindful Technology Usage Coach]]                      | 6
+4   | [[Mindful Technology Usage Coach]]                      | 7
 5   | [[Peer to Peer Mail Service]]                           | 1
 6   | [[Wacky compete-for-second-place multiplayer game]]     | 10
 7   | [[Remote desktop manager]]                              | 4
@@ -38,7 +38,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 24  | [[Employee Sorter: CLC Painting Proposal Project]]      | 9
 25  | [[Python Games (arcade games or one large game)]]       | 21
 26  | [[Heart Rate/Sleep Analysis Library]]                   | 3
-27  | [[Text Based Adventure Game]]                           | 14
+27  | [[Text Based Adventure Game]]                           | 15
 28  | [[Ministering App]]                                     | 5
 29  | [[Frasgird: SF economics game (UI prototype)]]          | 0
 
