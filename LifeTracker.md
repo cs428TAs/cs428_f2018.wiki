@@ -2,7 +2,7 @@ LifeTracker is an app (we will code in Java for Android) that tracks life purcha
 
 It could potentially be thought of like a subscription tracker
 
-## Interested Individuals
+## Team Crew Squad
 
 1. Kalin Nelson
 2. Jacob Michaelis
