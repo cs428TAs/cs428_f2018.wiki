@@ -8,3 +8,4 @@ Ideally, the library is written in a way that is fully cross platform (including
 2. Tyler Mercer
 3. Xander Moffatt
 4. Ryan Penfold
+5. Rebekah Hill
