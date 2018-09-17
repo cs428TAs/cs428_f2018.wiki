@@ -7,13 +7,5 @@ It could potentially be thought of like a subscription tracker
 1. Kalin Nelson
 2. Jacob Michaelis
 3. McKay Kerksiek
-4. Ben Guthrie
-5. Michael Boyd
-6. Mike Liddle
-7. Brandon Patrick
-8. Shawn Li
-9. Pauline Caussé
-10. Autumn Chapman
-11. Tanner Cranor
-12. Jonathon Meng
-13. Alex Wilson
+4. Brandon Patrick
+5. Tyler Grant
