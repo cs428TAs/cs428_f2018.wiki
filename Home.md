@@ -29,16 +29,16 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 15  | [[LifeTracker]]                                         | 11
 16  | [[Data Analytics Tool]]                                 | 3 Closed w/ Approval
 17  | [[iLife]]                                               | 5
-18  | [[Pile: A Self Organizing Notes App]]                   | 16
+18  | [[Pile: A Self Organizing Notes App]]                   | 17
 19  | [[2D Map Creator with Vision Impediments]]              | 5
 20  | [[Havenly]]                                             | 4
 21  | [[Collaborative IDE]]                                   | 1
 22  | [[Multiplayer Tamagotchi style Unity app]]              | 5
 23  | [[Math, But More]]                                      | 6
 24  | [[Employee Sorter: CLC Painting Proposal Project]]      | 9
-25  | [[Python Games (arcade games or one large game)]]       | 15
+25  | [[Python Games (arcade games or one large game)]]       | 16
 26  | [[Heart Rate/Sleep Analysis Library]]                   | 2
-27  | [[Text Based Adventure Game]]                           | 11
+27  | [[Text Based Adventure Game]]                           | 12
 28  | [[Ministering App]]                                     | 3
 29  | [[Frasgird: SF economics game (UI prototype)]]          | 0
 
