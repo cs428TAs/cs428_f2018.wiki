@@ -36,7 +36,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 22  | [[Multiplayer Tamagotchi style Unity app]]              | 8
 23  | [[Math, But More]]                                      | 6
 24  | [[Employee Sorter: CLC Painting Proposal Project]]      | 9
-25  | [[Python Games (arcade games or one large game)]]       | 20
+25  | [[Python Games (arcade games or one large game)]]       | 21
 26  | [[Heart Rate/Sleep Analysis Library]]                   | 3
 27  | [[Text Based Adventure Game]]                           | 14
 28  | [[Ministering App]]                                     | 5
