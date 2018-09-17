@@ -5,7 +5,7 @@ It could potentially be thought of like a subscription tracker
 ## Interested Individuals
 
 1. Kalin Nelson
-2. Jacob Kerksiek
+2. Jacob Michaelis
 3. McKay Kerksiek
 4. Ben Guthrie
 5. Michael Boyd
