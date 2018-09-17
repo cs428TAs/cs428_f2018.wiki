@@ -8,3 +8,7 @@ Here's a brief explanation of the initial part of game design as it exists:
 > Your initial and principal role is as Elare, Frasgird’s founder and administrator. With limited resources, you must plan the layout and building order of Frasgird, then use both local contacts and interstellar traders to have the requisite materials brought to the colony site. In so doing, you have to manage resources, relationships, and visibility to the rest of the universe.
 
 If you choose to work on this project, you can adapt/change the information at the Frasgird website as you choose, and I'll be happy to answer any questions on my original intent. 
+
+## Interested Individuals
+
+1. Philip Horton
