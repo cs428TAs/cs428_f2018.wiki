@@ -1,9 +1,11 @@
+# Background
 The idea is to create a SAAS product for casting agencies and casting directors that will adequately allow them to manage the day to day activities of cast management in a more orderly efficient and organized manner.
 
+# Skills needed
 This will manly be a Web based application so we will need people with Web dev experience
-Front-end( React,VUE, Angular)
-Back-end(Node-JS)
-Database(MongoDB,SQL)
+* Front-end( React,VUE, Angular)
+* Back-end(Node-JS)
+* Database(MongoDB,SQL)
 
 Components that will be built
 A Database that will keep track of a casts info, Height , weight, union affiliation, etc, different roles they have done for a production character/episode/season.
