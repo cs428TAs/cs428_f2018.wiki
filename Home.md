@@ -41,6 +41,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 27  | [[Text Based Adventure Game]]                           | 13
 28  | [[Ministering App]]                                     | 5
 29  | [[Frasgird: SF economics game (UI prototype)]]          | 0
+30  | Opensource viewer                                       | 1
 
 ### Instructions
 1. Create a new page from the wiki menu.<sup>1</sup>
