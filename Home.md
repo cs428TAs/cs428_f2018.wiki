@@ -21,9 +21,9 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 7   | [[Remote desktop manager]]                              | 4
 8   | [[Social Media for Family Events]]                      | 13
 9   | [[PropOwner]]                                           | 9
-10  | [[GM Tools]]                                            | 6
+10  | [[GM Tools]]                                            | 7
 11  | [[Game: Puzzle RPG Prototype]]                          | 8
-12  | [[ParkME: BYU's parking mitigation]]                    | 16
+12  | [[ParkME: BYU's parking mitigation]]                    | 17
 13  | [[TrashTalk (Website for a startup)]]                   | 6
 14  | [[Text Generation Playground]]                          | 2
 15  | [[LifeTracker]]                                         | 11
@@ -38,7 +38,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 24  | [[Employee Sorter: CLC Painting Proposal Project]]      | 9
 25  | [[Python Games (arcade games or one large game)]]       | 19
 26  | [[Heart Rate/Sleep Analysis Library]]                   | 3
-27  | [[Text Based Adventure Game]]                           | 13
+27  | [[Text Based Adventure Game]]                           | 14
 28  | [[Ministering App]]                                     | 5
 29  | [[Frasgird: SF economics game (UI prototype)]]          | 0
 
