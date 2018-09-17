@@ -21,7 +21,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 5   | [[Peer to Peer Mail Service]]                           | 1
 6   | [[Wacky compete-for-second-place multiplayer game]]     | 9
 7   | [[Remote desktop manager]]                              | 4
-8   | [[Social Media for Family Events]]                      | 7
+8   | [[Social Media for Family Events]]                      | 8
 9   | [[PropOwner]]                                           | 8
 10  | [[GM Tools]]                                            | 4
 11  | [[Game: Puzzle RPG Prototype]]                          | 7
@@ -40,7 +40,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 24  | [[Employee Sorter: CLC Painting Proposal Project]]      | 7
 25  | [[Python Games (arcade games or one large game)]]       | 9
 26  | [[Heart Rate/Sleep Analysis Library]]                   | 1
-26  | [[Text Based Adventure Game]]                           | 8
+26  | [[Text Based Adventure Game]]                           | 9
 
 ### Instructions
 1. Create a new page from the wiki menu.<sup>1</sup>
