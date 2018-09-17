@@ -21,3 +21,6 @@ Open to whatever. It will likely be a web app built from React Native with some 
 11. Finn Jameson
 12. Tyler Brady
 13. Justin Behnke
+14. Kip Hacking
+15. Brian Otte
+16. Jordan Ferrell
