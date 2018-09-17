@@ -21,8 +21,8 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 5   | [[Peer to Peer Mail Service]]                           | 1
 6   | [[Wacky compete-for-second-place multiplayer game]]     | 9
 7   | [[Remote desktop manager]]                              | 4
-8   | [[Social Media for Family Events]]                      | 8
-9   | [[PropOwner]]                                           | 8
+8   | [[Social Media for Family Events]]                      | 9
+9   | [[PropOwner]]                                           | 9
 10  | [[GM Tools]]                                            | 4
 11  | [[Game: Puzzle RPG Prototype]]                          | 7
 12  | [[ParkME: BYU's parking mitigation]]                    | 13
@@ -30,7 +30,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 14  | [[Text Generation Playground]]                          | 2
 15  | [[LifeTracker]]                                         | 11
 16  | [[Data Analytics Tool]]                                 | 3 Closed w/ Approval
-17  | [[iLife]]                                               | 3
+17  | [[iLife]]                                               | 4
 18  | [[Pile: A Self Organizing Notes App]]                   | 15
 19  | [[2D Map Creator with Vision Impediments]]              | 5
 20  | [[Havenly]]                                             | 4
