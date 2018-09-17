@@ -25,7 +25,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 9   | [[PropOwner]]                                           | 8
 10  | [[GM Tools]]                                            | 4
 11  | [[Game: Puzzle RPG Prototype]]                          | 7
-12  | [[ParkME: BYU's parking mitigation]]                    | 12
+12  | [[ParkME: BYU's parking mitigation]]                    | 13
 13  | [[TrashTalk (Website for a startup)]]                   | 6
 14  | [[Text Generation Playground]]                          | 2
 15  | [[LifeTracker]]                                         | 11
@@ -38,7 +38,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 22  | [[Multiplayer Tamagotchi style Unity app]]              | 5
 23  | [[Math, But More]]                                      | 6
 24  | [[Employee Sorter: CLC Painting Proposal Project]]      | 7
-25  | [[Python Games (arcade games or one large game)]]       | 9
+25  | [[Python Games (arcade games or one large game)]]       | 10
 26  | [[Heart Rate/Sleep Analysis Library]]                   | 1
 26  | [[Text Based Adventure Game]]                           | 9
 
