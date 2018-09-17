@@ -21,7 +21,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 7   | [[Remote desktop manager]]                              | 4
 8   | [[Social Media for Family Events]]                      | 13
 9   | [[PropOwner]]                                           | 9
-10  | [[GM Tools]]                                            | 8
+10  | [[GM Tools]]                                            | 9
 11  | [[Game: Puzzle RPG Prototype]]                          | 10
 12  | [[ParkME: BYU's parking mitigation]]                    | 17
 13  | [[TrashTalk (Website for a startup)]]                   | 6
