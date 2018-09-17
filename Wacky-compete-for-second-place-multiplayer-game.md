@@ -1,5 +1,4 @@
-I propose creating a wacky 2+ player game with the goal to get in second place rather than first.
-
+I propose creating a wacky 2+ player game with the goal to get in second place rather than first. 
 
 **Working title:** Fashionably Late
 
@@ -17,12 +16,7 @@ Race between various shops to gather items for an outfit. Once your outfit is co
 ## Interested Individuals
 
 1. Benjamin Worlton
-2. Abram Beazer
-3. Kyle March
-4. Jared Haviland
-5. Tyler Mercer
-6. Michael Gardner
-7. Maxwell Clemens
-8. Justin Brunner
-9. Brennan Mitchell
-10. Britton Bunn
+2. Eric Holm
+3. Brennan Mitchell
+4. Ryan Struthers
+5. Garret Wilhelm
