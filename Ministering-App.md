@@ -30,3 +30,4 @@ Other
 ## Member Sign Up
 1. Kwan Ko
 2. Tyler Brady
+3. Joshua Stephens
