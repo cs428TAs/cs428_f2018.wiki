@@ -14,3 +14,4 @@ physics! sound wave manipulation! statistics! Fractals! So many things that neve
 4. Jacob Easley
 5. Kyle March
 6. Autumn Chapman
+7. Nelson Whitney
