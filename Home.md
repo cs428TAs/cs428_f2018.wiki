@@ -39,7 +39,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 25  | [[Python Games (arcade games or one large game)]]       | 13
 26  | [[Heart Rate/Sleep Analysis Library]]                   | 2
 27  | [[Text Based Adventure Game]]                           | 11
-28  | [[Ministering App]]                                     | 1
+28  | [[Ministering App]]                                     | 3
 29  | [[Frasgird: SF economics game (UI prototype)]]          | 0
 
 ### Instructions
