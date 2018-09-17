@@ -6,3 +6,4 @@ Ideally, the library is written in a way that is fully cross platform (including
 
 1. Connor Hewitt
 2. Tyler Mercer
+3. Xander Moffatt
