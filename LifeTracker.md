@@ -2,8 +2,8 @@ LifeTracker is an app (we will code in Java for Android) that tracks life purcha
 
 ## Team Crew Squad
 
-1. Kalin Nelson
-2. Jacob Michaelis
-3. McKay Kerksiek
-4. Brandon Patrick
-5. Tyler Grant
+1. Kalin Nelson - Project Manager
+2. Jacob Michaelis - Chief Architect
+3. McKay Kerksiek - Engineering Intern
+4. Brandon Patrick - Senior Engineer
+5. Tyler Grant - Senior Engineer
