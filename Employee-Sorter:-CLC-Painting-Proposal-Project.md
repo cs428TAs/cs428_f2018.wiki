@@ -87,3 +87,4 @@ Contact me with any questions you may have.
 5. Tanner Cranor (web-app!)
 6. Jacob Huffaker
 7. Seth Johnson
+8. Jeremy Keith
