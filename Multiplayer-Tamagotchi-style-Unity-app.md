@@ -15,3 +15,4 @@ The app will be made in **Unity** to make it easier to develop for both Android 
 3. Maxwell Clemens
 4. Brennan Mitchell
 5. Jacob Huffaker
+6. Jeremy Keith
