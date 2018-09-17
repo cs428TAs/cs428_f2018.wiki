@@ -27,3 +27,4 @@ Features:
 14. McKay Kerksiek
 15. Jacob Michaelis
 16. Shawn Li
+17. Curtis Oakley
