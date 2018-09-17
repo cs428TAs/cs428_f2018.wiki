@@ -14,8 +14,6 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 
 *#* | Project                                                 | # of interested individuals 
 ----|---------------------------------------------------------|----------------------------
-1   | [[Joseph's Proposal Example]]                           | 1
-2   | [[My Nifty Project]]                                    | 1
 3   | [["Jackbox Games" like Game for Mobile Devices]]        | 1
 4   | [[Mindful Technology Usage Coach]]                      | 5
 5   | [[Peer to Peer Mail Service]]                           | 1
@@ -42,6 +40,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 26  | [[Heart Rate/Sleep Analysis Library]]                   | 2
 27  | [[Text Based Adventure Game]]                           | 11
 28  | [[Ministering App]]                                     | 1
+29  | [[Frasgird: SF economics games (UI prototype)]]         | 0
 
 ### Instructions
 1. Create a new page from the wiki menu.<sup>1</sup>
