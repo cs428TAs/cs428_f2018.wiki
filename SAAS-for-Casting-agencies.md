@@ -7,7 +7,7 @@ This will manly be a Web based application so we will need people with Web dev e
 * Back-end(Node-JS)
 * Database(MongoDB,SQL)
 
-Components that will be built
+# Components 
 A Database that will keep track of a casts info, Height , weight, union affiliation, etc, different roles they have done for a production character/episode/season.
 
 A form that can be customizable that a casting director can email out to get the info the need from the potential cast members/extras
