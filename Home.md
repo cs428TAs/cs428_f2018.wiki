@@ -26,7 +26,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 12  | [[ParkME: BYU's parking mitigation]]                    | 17
 13  | [[TrashTalk (Website for a startup)]]                   | 6
 14  | [[Text Generation Playground]]                          | 2
-15  | [[LifeTracker]]                                         | 11
+15  | [[LifeTracker]]                                         | 13
 16  | [[Data Analytics Tool]]                                 | 3 Closed w/ Approval
 17  | [[iLife]]                                               | 6
 18  | [[Pile: A Self Organizing Notes App]]                   | 19
