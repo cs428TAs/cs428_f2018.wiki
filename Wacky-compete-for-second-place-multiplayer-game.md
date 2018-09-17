@@ -25,3 +25,4 @@ Race between various shops to gather items for an outfit. Once your outfit is co
 7. Maxwell Clemens
 8. Justin Brunner
 9. Brennan Mitchell
+10. Britton Bunn
