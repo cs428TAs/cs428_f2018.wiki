@@ -24,3 +24,4 @@ Open to whatever. It will likely be a web app built from React Native with some 
 14. Kip Hacking
 15. Brian Otte
 16. Jordan Ferrell
+17. Michael Boyd
