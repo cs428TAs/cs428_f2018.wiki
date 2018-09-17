@@ -22,3 +22,4 @@ Features:
 9. Trent Folkman
 10. Abram Beazer
 11. Kwan Ko
+12. Jay Davis
