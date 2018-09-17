@@ -29,7 +29,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 15  | [[LifeTracker]]                                         | 11
 16  | [[Data Analytics Tool]]                                 | 3 Closed w/ Approval
 17  | [[iLife]]                                               | 6
-18  | [[Pile: A Self Organizing Notes App]]                   | 18
+18  | [[Pile: A Self Organizing Notes App]]                   | 19
 19  | [[2D Map Creator with Vision Impediments]]              | 5
 20  | [[Havenly]]                                             | 4
 21  | [[Collaborative IDE]]                                   | 1
