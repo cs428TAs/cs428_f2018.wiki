@@ -28,7 +28,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 14  | [[Text Generation Playground]]                          | 2
 15  | [[LifeTracker]]                                         | 11
 16  | [[Data Analytics Tool]]                                 | 3 Closed w/ Approval
-17  | [[iLife]]                                               | 5
+17  | [[iLife]]                                               | 6
 18  | [[Pile: A Self Organizing Notes App]]                   | 17
 19  | [[2D Map Creator with Vision Impediments]]              | 5
 20  | [[Havenly]]                                             | 4
@@ -37,7 +37,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 23  | [[Math, But More]]                                      | 6
 24  | [[Employee Sorter: CLC Painting Proposal Project]]      | 9
 25  | [[Python Games (arcade games or one large game)]]       | 16
-26  | [[Heart Rate/Sleep Analysis Library]]                   | 2
+26  | [[Heart Rate/Sleep Analysis Library]]                   | 3
 27  | [[Text Based Adventure Game]]                           | 12
 28  | [[Ministering App]]                                     | 3
 29  | [[Frasgird: SF economics game (UI prototype)]]          | 0
