@@ -16,3 +16,4 @@ Will allow people to share stories, photos, and other memories of family events 
 6. Jordan Ferrell
 7. Seth Johnson
 8. Trent Folkman
+9. David Corey
