@@ -21,6 +21,7 @@ For DIY Property Owners who suffer from expensive and time consuming Property Ma
 - Tyler Grant
 - Max Bassett
 - Tanner Cranor
+- David Corey
 
 #### Disclaimer:
 This is an actual business idea I'm working on with some friends; therefore, no equity or ownership will be offered for working on this project. However, I do want to enter this idea into the app competitions here at BYU and will split any winnings that come from the competition with the members of the team. 
