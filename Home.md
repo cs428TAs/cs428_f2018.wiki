@@ -40,7 +40,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 26  | [[Heart Rate/Sleep Analysis Library]]                   | 2
 27  | [[Text Based Adventure Game]]                           | 11
 28  | [[Ministering App]]                                     | 1
-29  | [[Frasgird: SF economics games (UI prototype)]]         | 0
+29  | [[Frasgird: SF economics game (UI prototype)]]          | 0
 
 ### Instructions
 1. Create a new page from the wiki menu.<sup>1</sup>
