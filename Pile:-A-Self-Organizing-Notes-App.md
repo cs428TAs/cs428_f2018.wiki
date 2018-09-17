@@ -31,3 +31,5 @@ This project is doable by the end of the semester. If there's ever been a time t
 18. Michael Boyd
 19. Britton Bunn
 20. Robert Hanna
+21. McKay Kerksiek
+22. Jacob Michaelis
