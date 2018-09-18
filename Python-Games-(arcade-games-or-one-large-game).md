@@ -9,6 +9,15 @@ If one small game seems "too easy", I think it would be fun to build a whole arc
 
 Either that or build one larger game (For example, building many mario levels and the overworld). Maybe an RPG like [this one built in Python](https://www.youtube.com/watch?v=MkZXaDQfTSo)
 
+## TEAM
+
+- Stephen Cowley
+- Dillon Astin
+- Joshua Campbell
+- Trent Folkman
+- Brandon Fry
+- Joshua Stephens
+
 ## Interested Individuals
 
 1. Stephen Cowley
