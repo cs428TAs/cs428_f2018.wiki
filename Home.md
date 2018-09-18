@@ -7,6 +7,9 @@ Welcome to the cs428_f2018 wiki!
 This wiki hosts our Kickstarter. After the projects have either been "funded" or "dropped," this site will hold the links to each project's Github page.
 
 ## Final Projects
+*#* | Project                                                 | # of individuals on team
+----|---------------------------------------------------------|----------------------------
+1   | [[Python Games (arcade games or one large game)]]       | 6
 
 (TBD)
 
@@ -36,7 +39,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 22  | [[Multiplayer Tamagotchi style Unity app]]              | 8
 23  | [[Math, But More]]                                      | 6
 24  | [[Employee Sorter: CLC Painting Proposal Project]]      | 9
-25  | [[Python Games (arcade games or one large game)]]       | 6 on team
+25  | [[Python Games (arcade games or one large game)]]       | 21
 26  | [[Heart Rate/Sleep Analysis Library]]                   | 5
 27  | [[Text Based Adventure Game]]                           | 15
 28  | [[Ministering App]]                                     | 6
