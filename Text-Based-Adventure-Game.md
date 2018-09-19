@@ -1,7 +1,7 @@
 If you've ever played Zork or similar games, I'd like to recreate that style of game, but on a slightly larger scale.  Most likely single player, but multi-player is not out of the realm of possibility.
 
 Features:
-* Unique and interesting guilds/Classes
+* Unique and interesting guilds/classes
 * Skills and spells
 * Combat
 * Quests
@@ -15,7 +15,7 @@ Features:
 2. Jared Haviland
 3. Isaak Sampson
 4. Robert Hanna
-5. Kwankyu Ko
+5. Kwank Ko
 
 ## Interested Individuals
 
