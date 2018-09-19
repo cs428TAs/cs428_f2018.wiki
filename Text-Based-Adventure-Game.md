@@ -15,7 +15,7 @@ Features:
 2. Jared Haviland
 3. Isaak Sampson
 4. Robert Hanna
-5. Kwank Ko
+5. Kwan Ko
 
 ## Interested Individuals
 
