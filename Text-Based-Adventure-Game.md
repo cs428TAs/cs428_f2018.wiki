@@ -9,6 +9,14 @@ Features:
 * Massive map made possible by dynamically generated "wilderness" area
 * Open world
 
+## Final Team Members
+
+1. Connor Hewitt
+2. Jared Haviland
+3. Isaak Sampson
+4. Robert Hanna
+5. Kwankyu Ko
+
 ## Interested Individuals
 
 1. Connor Hewitt
