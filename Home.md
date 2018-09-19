@@ -10,6 +10,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 *#* | Project                                                 | # of individuals on team
 ----|---------------------------------------------------------|----------------------------
 1   | [[Python Games (arcade games or one large game)]]       | 6
+2   | [GM TOols](https://github.com/litsters/GMTools/wiki)    | 5
 
 (TBD)
 
