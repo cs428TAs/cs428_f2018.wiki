@@ -13,6 +13,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 2   | [GM Tools](https://github.com/litsters/GMTools/wiki)    | 5
 3   | [Employee Sorter: CLC Painting](https://github.com/jaerod95/clc-painting-server/wiki) | 5
 4   | [[Wacky compete-for-second-place multiplayer game]]     | 5
+5  | [[LifeTracker]]                                         | 5
 
 (TBD)
 
@@ -32,7 +33,6 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 12  | [[ParkME: BYU's parking mitigation]]                    | 18
 13  | [[TrashTalk (Website for a startup)]]                   | 6
 14  | [[Text Generation Playground]]                          | 2
-15  | [[LifeTracker]]                                         | 13
 16  | [[Data Analytics Tool]]                                 | 3 Closed w/ Approval
 17  | [[iLife]]                                               | 6
 18  | [[Pile: A Self Organizing Notes App]]                   | 19
