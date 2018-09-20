@@ -18,9 +18,6 @@ For DIY Property Owners who suffer from expensive and time consuming Property Ma
 - Autumn Chapman
 - Ileana Heaton
 - Ali Harrison
-- Tyler Grant
-- Max Bassett
-- Tanner Cranor
 - David Corey
 
 #### Disclaimer:
