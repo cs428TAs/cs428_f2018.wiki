@@ -16,6 +16,7 @@ Features:
 3. Isaak Sampson
 4. Robert Hanna
 5. Kwan Ko
+6. Tyler Brady
 
 ## Interested Individuals
 
