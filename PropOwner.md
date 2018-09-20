@@ -12,7 +12,7 @@ For DIY Property Owners who suffer from expensive and time consuming Property Ma
 - Vue.js 
 - SaaS
 
-### Interested Individuals
+### Individuals on Team
 - Brandon Derbidge
 - Austin Hwang
 - Autumn Chapman
