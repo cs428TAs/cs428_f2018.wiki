@@ -17,6 +17,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 6   | [Math, But More](https://github.com/a1994lex/math-but-more/wiki) | 6
 7   | [[PropOwner]]                                           | 6
 8   | [Game: Puzzle RPG Prototype](https://github.com/JacobHuffaker7/puzzlerpg/wiki)  | 6
+9   | [[Data Analytics Tool]]                                 | 3
 (TBD)
 
 ## Proposed Projects
