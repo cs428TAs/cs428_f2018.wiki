@@ -9,27 +9,13 @@ This project is doable by the end of the semester. If there's ever been a time t
 
 [Evernote lost its CTO, CFO, CPO and HR head in the last month as it eyes another fundraise](https://techcrunch.com/2018/09/04/evernote-lost-its-cto-cfo-cpo-and-hr-head-in-the-last-month-as-it-eyes-another-fundraise/)
 
-## Interested Individuals
+## Assigned Members
 
 1. Justin Egbert
 2. Benjamin Davis
-3. Jared Haviland
-4. Stephanie Brown
-5. Clayton Kingsbury
-6. Ileana Heaton
-7. Andrew Gill
-8. Nelson Whitney
-9. Sam Beckett
-10. Ali Harrison
-11. Brennan Mitchell
-12. Jacob Huffaker
-13. Allison Walke
-14. Edward A. Portela
-15. Joshua Stephens
-16. David Corey
-17. Jay Davis
-18. Michael Boyd
-19. Britton Bunn
-20. Robert Hanna
-21. McKay Kerksiek
-22. Jacob Michaelis
+3. Clayton Kingsbury
+4. Andrew Gill
+5. Sam Beckett
+6. Allison Walke
+7. Jay Davis
+8. Andrew Olson
