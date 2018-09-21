@@ -14,7 +14,7 @@ However, if you are interested in learning more about the project or joining the
 * AWS
 * PSQL
 
-## Participating Individuals (Closed)
+## Team members
 
 1. Chris Bradshaw
 2. Dustin Watkins
