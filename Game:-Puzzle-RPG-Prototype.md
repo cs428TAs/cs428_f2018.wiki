@@ -24,15 +24,10 @@ That's the basic idea! Obviously the specifics regarding gameplay and developmen
 * Unity 2D
 * Java / C#
 
-## Interested Individuals
+## Final Team
 1. Abram Beazer
 2. Michael Gardner
 3. Maxwell Clemens
 4. Justin Brunner
-5. Garrett Wilhelm
-6. Jacob Huffaker
-7. Benjamin Worlton
-8. Jonah Henderson
-9. Britton Bunn
-10. Philip Horton
-11. Ryan Penfold
+5. Jacob Huffaker
+6. Philip Horton
