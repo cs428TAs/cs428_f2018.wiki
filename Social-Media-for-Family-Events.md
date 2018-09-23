@@ -7,14 +7,6 @@ Will allow people to share stories, photos, and other memories of family events 
 * Angular 6
 * NodeJS
 
-# Interested Individuals
+# Team
 1. Mike Crowther
-2. Andrew Olson
-3. Jay Davis
-4. Tanner Cranor
-5. Dillon Astin
-6. Jordan Ferrell
-7. Seth Johnson
-8. Trent Folkman
-9. David Corey
-10. Ben Guthrie
+2. Ben Guthrie
