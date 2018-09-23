@@ -20,7 +20,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 9   | [[Data Analytics Tool]]                                 | 3
 10  | [[ParkME: BYU's parking mitigation]]                    | 9
 11   | [[Social Media for Family Events]]                      | 2
-12 | [Trash Talk](https://github.com/jmango22/TrashTalk/wiki/TrashTalk-Wiki) | 6
+12 | [Trash Talk](https://github.com/jmango22/TrashTalk/wiki/Trash-Talk-Home) | 6
 
 ## Proposed Projects
 
