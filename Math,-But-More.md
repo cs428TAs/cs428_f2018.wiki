@@ -15,3 +15,5 @@ physics! sound wave manipulation! statistics! Fractals! So many things that neve
 5. Kyle March
 6. Autumn Chapman
 7. Nelson Whitney
+
+NOTE: the more updated version of our wiki can be found at this link https://github.com/a1994lex/math-but-more/wiki
