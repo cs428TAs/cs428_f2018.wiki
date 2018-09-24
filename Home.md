@@ -18,7 +18,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 7   | [[PropOwner]]                                           | 6
 8   | [Game: Puzzle RPG Prototype](https://github.com/JacobHuffaker7/puzzlerpg/wiki)  | 6
 9   | [[Data Analytics Tool]]                                 | 3
-10  | [[ParkME: BYU's parking mitigation]]                    | 9
+10  | [ParkME: BYU's parking mitigation](https://github.com/michaeldboyd/ParkMe/wiki)                    | 9
 11   | [[Social Media for Family Events]]                      | 2
 12 | [Trash Talk](https://github.com/jmango22/TrashTalk/wiki/Trash-Talk-Home) | 6
 
