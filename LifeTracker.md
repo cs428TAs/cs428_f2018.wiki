@@ -8,6 +8,17 @@ LifeTracker is an app (we will code in Java for Android) that tracks purchases, 
 4. Brandon Patrick
 5. Tyler Grant
 
+## Organization
+
+1. Project Manager (Kalin)
+- STUFF
+2. Chief Architect (Jacob)
+- MORE STUFF
+3. Front End Developer (McKay)
+- Other more stuffs
+4. Back End Developer (Brandon & Tyler)
+- Other more stuff
+
 ## Link to Private Repo
 
 [LifeTracker](https://github.com/AlanMTuring/LifeTrackerRepo)
