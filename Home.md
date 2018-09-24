@@ -51,7 +51,6 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 26  | [[Heart Rate/Sleep Analysis Library]]                   | 5
 27  | [[Text Based Adventure Game]]                           | 15
 28  | [[Ministering App]]                                     | 6
-29  | [[Frasgird: SF economics game (UI prototype)]]          | 1
 30  | [[Timed Collaborative Task Tracker]]                    | 1
 31  | [SAAS for Casting agencies](https://github.com/cs428TAs/cs428_f2018/wiki/SAAS-for-Casting-agencies) | 1
 
