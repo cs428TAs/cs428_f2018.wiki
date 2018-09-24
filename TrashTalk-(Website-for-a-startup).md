@@ -5,12 +5,9 @@ TrashTalk is a BYU startup aimed at making waste and recycling collection more e
 Currently, the sensors report data via a cloud service called Particle.io. Particle has API’s but typically we’ve used webhooks to send the sensor data when they report, in JSON format.
 We need a website that is well built and can scale up to help customers use this data.
 
-## TrashTalk Background:
+## Org Chart:
 
-TrashTalk is a BYU startup aimed at making waste and recycling collection more efficient and more sustainable using Internet of Things technology. We create sensors that monitor the fullness of containers and dumpsters and use that data to provide collection optimization reducing unnecessary pickups and routes and thereby reducing collection costs.
-
-Currently, the sensors report data via a cloud service called Particle.io. Particle has API’s but typically we’ve used webhooks to send the sensor data when they report, in JSON format.
-We need a website that is well built and can scale up to help customers use this data.
+![Org Chart](mikeliddle.com/assets/OrgChart.png)
 
 ## Requirements:
 
@@ -74,7 +71,7 @@ We need a website that is well built and can scale up to help customers use this
     * Probably will want to switch to a relational database, like MySQL or MariaDB
   * Switch to Vue or React
 
-## Interested Individuals
+## Team Members
 
 1. Mike Liddle
 2. Jacob Easley
