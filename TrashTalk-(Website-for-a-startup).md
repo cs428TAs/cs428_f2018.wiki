@@ -5,8 +5,52 @@ TrashTalk is a BYU startup aimed at making waste and recycling collection more e
 Currently, the sensors report data via a cloud service called Particle.io. Particle has API’s but typically we’ve used webhooks to send the sensor data when they report, in JSON format.
 We need a website that is well built and can scale up to help customers use this data.
 
+## TrashTalk Background:
+
+TrashTalk is a BYU startup aimed at making waste and recycling collection more efficient and more sustainable using Internet of Things technology. We create sensors that monitor the fullness of containers and dumpsters and use that data to provide collection optimization reducing unnecessary pickups and routes and thereby reducing collection costs.
+
+Currently, the sensors report data via a cloud service called Particle.io. Particle has API’s but typically we’ve used webhooks to send the sensor data when they report, in JSON format.
+We need a website that is well built and can scale up to help customers use this data.
+
 ## Requirements:
 
+### Main Goal: Cater to BYU's needs
+ * 19 compactors (can't really have routes, but there can be a swap option)
+ * 30 or so cardboard containers
+ * 50 or so sensors that BYU could use from their app.
+
+### MVP:
+* Admin portal
+  * CRUD on containers
+  * CRUD on sensors and attach to containers
+  * Alerts of bad sensors
+* Map and sorted list of sensors
+  * Sort by 
+  * Organized visual list of sensors with important information
+
+### Additional Features (Time permitting):
+
+* Need to split up dumpsters into efficient driving zones.
+
+* Administrative portal updates
+  * How are sensors working?
+  * How are the battery levels?
+  * See what customers see (view as option)
+
+* Automated Routes that can be sent to drivers to assign daily work
+  * Based on zones and how full they are.
+  * Editable routes
+    
+* Analyze trends in dumpsters
+  * 80% and fills fast, pick up today.
+  * 80% and fills slow, maybe tomorrow.
+  * Automated Alerts 
+
+* Automatic email to customer when container is added to route
+
+* Monthly report with billing
+
+## Other Requirements:
 * The Website needs to have a secure login for different users of an organization to log on and use.
 * The Website is mobile friendly and can be used on smart phones and tablets.
 * The Website has a dashboard where a manager could view all the current containers, with the sensor readings and see the following:
@@ -19,6 +63,16 @@ We need a website that is well built and can scale up to help customers use this
 * Containers are categorized into 25% or less full, 50% or less full, 50-75% 75-90%, and above 90% as completely full.
 * Collection routes are automatically generated based on fullness and zones.
 * Routes are editable, but they are submitted for a service request, and then can be marked and submitted as completed.
+
+	
+## How do the sensors work?
+* TrashTalk configures how often they report
+* Two readings give you 80-95% of the time what's happening in the dumpster.
+* Currently reporting to Particle.io
+  * May switch cloud services in future
+  * Currently reporting to firebase
+    * Probably will want to switch to a relational database, like MySQL or MariaDB
+  * Switch to Vue or React
 
 ## Interested Individuals
 
