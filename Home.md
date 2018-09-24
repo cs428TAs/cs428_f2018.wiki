@@ -28,7 +28,6 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 *#* | Project                                                 | # of interested individuals 
 ----|---------------------------------------------------------|----------------------------
 3   | [["Jackbox Games" like Game for Mobile Devices]]        | 1
-4   | [[Mindful Technology Usage Coach]]                      | 7
 5   | [[Peer to Peer Mail Service]]                           | 1
 6   | [[Wacky compete-for-second-place multiplayer game]]     | 10
 7   | [[Remote desktop manager]]                              | 4
