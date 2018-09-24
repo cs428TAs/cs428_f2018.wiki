@@ -28,7 +28,6 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 *#* | Project                                                 | # of interested individuals 
 ----|---------------------------------------------------------|----------------------------
 6   | [[Wacky compete-for-second-place multiplayer game]]     | 10
-7   | [[Remote desktop manager]]                              | 4
 8   | [[Social Media for Family Events]]                      | 13
 9   | [[PropOwner]]                                           | 9
 10  | [[GM Tools]]                                            | 9
