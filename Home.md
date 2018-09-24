@@ -21,7 +21,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 10  | [ParkME: BYU's parking mitigation](https://github.com/michaeldboyd/ParkMe/wiki)                    | 9
 11   | [[Social Media for Family Events]]                      | 2
 12 | [Trash Talk](https://github.com/jmango22/TrashTalk/wiki/Trash-Talk-Home) | 6
-27  | [[Text Based Adventure Game]]                           | 6
+13  | [[Text Based Adventure Game]]                           | 6
 
 ## Proposed Projects
 
