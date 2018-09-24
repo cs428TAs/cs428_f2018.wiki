@@ -13,7 +13,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 2   | [GM Tools](https://github.com/litsters/GMTools/wiki)    | 5
 3   | [Employee Sorter: CLC Painting](https://github.com/jaerod95/clc-painting-server/wiki) | 5
 4   | [[Wacky compete-for-second-place multiplayer game]]     | 5
-5   | [LifeTracker](https://github.com/AlanMTuring/LifeTrackerRepo) | 5
+5   | [[LifeTracker]] | 5
 6   | [Math, But More](https://github.com/a1994lex/math-but-more/wiki) | 6
 7   | [[PropOwner]]                                           | 6
 8   | [Game: Puzzle RPG Prototype](https://github.com/JacobHuffaker7/puzzlerpg/wiki)  | 6
