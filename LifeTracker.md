@@ -25,7 +25,15 @@ LifeTracker is an app (we will code in Java for Android) that tracks purchases, 
     - Communicate with Back-End Developers to ensure functionality
 4. Back-End Developer (Brandon & Tyler)
     - Communicate with Chief Architect to implement approved technologies
-    - 
+    - Communicate with Front-End Developer to ensure functionality
+    - Develop server and logic
+5. Database Administrator (Brandon)
+    - Monitor database design and security
+    - Communicate with Back-End Developers to ensure easy database access
+6. Quality Assurance Director (Tyler)
+    - Assure quality in the product
+    - Oversee and document automated tests
+    - Oversee and document manual tests
 
 ## Link to Private Repo
 
