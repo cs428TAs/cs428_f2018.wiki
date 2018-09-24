@@ -11,13 +11,17 @@ LifeTracker is an app (we will code in Java for Android) that tracks purchases, 
 ## Organization
 
 1. Project Manager (Kalin)
-- STUFF
+     Communicate with Chief Architect about goals and deadlines
+     Keep tabs on Developers for features to be released
+     Assure all deadlines are met
+     Re-assess and re-direct as needed
 2. Chief Architect (Jacob)
-- MORE STUFF
-3. Front End Developer (McKay)
-- Other more stuffs
-4. Back End Developer (Brandon & Tyler)
-- Other more stuff
+     Research and approve technology stack
+     
+3. Front-End Developer (McKay)
+     
+4. Back-End Developer (Brandon & Tyler)
+     
 
 ## Link to Private Repo
 
