@@ -9,4 +9,5 @@ LifeTracker is an app (we will code in Java for Android) that tracks purchases, 
 5. Tyler Grant
 
 ##Link to Private Repo
-[LifeTracker](http://)
+
+[LifeTracker](https://github.com/AlanMTuring/LifeTrackerRepo)
