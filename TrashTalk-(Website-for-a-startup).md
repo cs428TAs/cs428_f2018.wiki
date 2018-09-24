@@ -7,7 +7,7 @@ We need a website that is well built and can scale up to help customers use this
 
 ## Org Chart:
 
-![Org Chart](mikeliddle.com/assets/OrgChart.png)
+![Org Chart](http://mikeliddle.com/assets/OrgChart.png)
 
 ## Requirements:
 
