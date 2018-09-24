@@ -16,12 +16,16 @@ LifeTracker is an app (we will code in Java for Android) that tracks purchases, 
     - Assure all deadlines are met
     - Re-assess and re-direct as needed
 2. Chief Architect (Jacob)
-     Research and approve technology stack
-     
+    - Research and approve technology stack
+    - Communicate with Back-End Developers to assure clean code and good design
+    - Supervise code review
 3. Front-End Developer (McKay)
-     
+    - Run user interviews to design user experience
+    - Develop front-end code
+    - Communicate with Back-End Developers to ensure functionality
 4. Back-End Developer (Brandon & Tyler)
-     
+    - Communicate with Chief Architect to implement approved technologies
+    - 
 
 ## Link to Private Repo
 
