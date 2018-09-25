@@ -82,7 +82,7 @@ Synthesize the ideas of the developers and decide the high-level architecture of
 
 **Backend Middleware Developer:**
 
-**UX/UI Designer and Developer: making sure the User Interface is simple, clean and easy to use. Design and implement the layout so it works both in desktop and mobile environment. 
+**UX/UI Designer and Developer:** making sure the User Interface is simple, clean and easy to use. Design and implement the layout so it works both in desktop and mobile environment. 
 
 **Front End Developer and Git Chief:**
 
