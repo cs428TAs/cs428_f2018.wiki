@@ -1,0 +1,2 @@
+![Weekly Status Report](http://cs428.cs.byu.edu/wp-content/uploads/2018/08/Status.jpg)
+[Weekly Status Report](https://docs.google.com/spreadsheets/d/1RpNRHm5ScydKVb1xJFZKhoUl9JWnVBlRXBR6BV6gl8A/edit?usp=sharing)
