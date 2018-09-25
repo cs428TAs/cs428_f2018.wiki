@@ -5,24 +5,7 @@ TrashTalk is a BYU startup aimed at making waste and recycling collection more e
 Currently, the sensors report data via a cloud service called Particle.io. Particle has API’s but typically we’ve used webhooks to send the sensor data when they report, in JSON format.
 We need a website that is well built and can scale up to help customers use this data.
 
-## Org Chart:
 
-![Org Chart](http://mikeliddle.com/assets/OrgChart.png)
-
-**Project Manager:**
-
-**Chief Architect & QA:**
-Synthesize the ideas of the developers and decide the high-level architecture of the application, the tools to be used and the standards that will guide development. Write integration tests and black box unit tests.
-
-**Backend API Developer:**
-
-**Backend Middleware Developer:**
-
-**UX/UI Designer and Developer:**
-
-**Front End Developer and Git Chief:**
-
-**Front End Developer:**
 
 ## Requirements:
 
@@ -86,12 +69,31 @@ Synthesize the ideas of the developers and decide the high-level architecture of
     * Probably will want to switch to a relational database, like MySQL or MariaDB
   * Switch to Vue or React
 
+## Org Chart:
+
+![Org Chart](http://mikeliddle.com/assets/OrgChart.png)
+
+**Project Manager:**
+
+**Chief Architect & QA:**
+Synthesize the ideas of the developers and decide the high-level architecture of the application, the tools to be used and the standards that will guide development. Write integration tests and black box unit tests.
+
+**Backend API Developer:**
+
+**Backend Middleware Developer:**
+
+**UX/UI Designer and Developer: making sure the User Interface is simple, clean and easy to use. Design and implement the layout so it works both in desktop and mobile environment. 
+
+**Front End Developer and Git Chief:**
+
+**Front End Developer:**
+
 ## Team Members
 
 1. Mike Liddle
 2. Jacob Easley
 3. Charles Tolley
 4. Arthur Buck
-5. Shawn Li : UX/UI designer, making sure the User Interface is simple, clean and easy to use. Design the layout so it works both in desktop and mobile environment. 
+5. Shawn Li
 6. Edward A. Portela
 7. Jonathon Meng
