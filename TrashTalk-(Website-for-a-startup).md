@@ -77,6 +77,6 @@ We need a website that is well built and can scale up to help customers use this
 2. Jacob Easley
 3. Charles Tolley
 4. Arthur Buck
-5. Shawn Li
+5. Shawn Li : UX/UI designer, making sure the User Interface is simple, clean and easy to use. Design the layout so it works both in desktop and mobile environment. 
 6. Edward A. Portela
 7. Jonathon Meng
