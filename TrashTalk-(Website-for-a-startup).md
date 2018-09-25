@@ -9,6 +9,21 @@ We need a website that is well built and can scale up to help customers use this
 
 ![Org Chart](http://mikeliddle.com/assets/OrgChart.png)
 
+**Project Manager:**
+
+**Chief Architect & QA:**
+Synthesize the ideas of the developers and decide the high-level architecture of the application, the tools to be used and the standards that will guide development. Write integration tests and black box unit tests.
+
+**Backend API Developer:**
+
+**Backend Middleware Developer:**
+
+**UX/UI Designer and Developer:**
+
+**Front End Developer and Git Chief:**
+
+**Front End Developer:**
+
 ## Requirements:
 
 ### Main Goal: Cater to BYU's needs
