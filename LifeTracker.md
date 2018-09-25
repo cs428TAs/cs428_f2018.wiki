@@ -10,7 +10,7 @@ LifeTracker is an app (we will code in Java for Android) that tracks purchases, 
 
 ## Organization
 
-![OrgChart](https://github.com/AlanMTuring/LifeTrackerRepo/blob/master/LifeTracker%20-%20Org%20Chart.pdf)
+![OrgChart](https://github.com/AlanMTuring/LifeTrackerRepo/blob/master/OrgChart.jpeg)
 
 1. Project Manager (Kalin)
     - Communicate with Chief Architect about goals and deadlines
