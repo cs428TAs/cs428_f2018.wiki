@@ -84,7 +84,7 @@ Synthesize the ideas of the developers and decide the high-level architecture of
 
 **UX/UI Designer and Developer:** making sure the User Interface is simple, clean and easy to use. Design and implement the layout so it works both in desktop and mobile environment. 
 
-**Front End Developer and Git Chief:**
+**Front End Developer and Git Chief:** implements the user interface based on the designs and specifications. Reviews pull requests to ensure compatibility, uniformity, and correctness. 
 
 **Front End Developer:**
 
