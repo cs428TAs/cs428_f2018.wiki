@@ -17,3 +17,5 @@ Either that or build one larger game (For example, building many mario levels an
 - Trent Folkman
 - Brandon Fry
 - Joshua Stephens
+
+## ORGANIZATION
