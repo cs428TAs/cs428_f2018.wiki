@@ -39,7 +39,6 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 17  | [[iLife]]                                               | 6
 18  | [[Pile: A Self Organizing Notes App]]                   | 19
 20  | [[Havenly]]                                             | 4
-21  | [[Collaborative IDE]]                                   | 1
 22  | [[Multiplayer Tamagotchi style Unity app]]              | 8
 23  | [[Math, But More]]                                      | 6
 24  | [[Employee Sorter: CLC Painting Proposal Project]]      | 9
