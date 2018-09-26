@@ -22,6 +22,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 11   | [[Social Media for Family Events]]                      | 2
 12 | [[TrashTalk (Website for a startup)]] | 6
 13  | [[Text Based Adventure Game]]                           | 6
+14  | [[Pile: A Self Organizing Notes App]]                   | 8
 
 ## Proposed Projects
 
@@ -37,7 +38,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 14  | [[Text Generation Playground]]                          | 2
 16  | [[Data Analytics Tool]]                                 | 3 Closed w/ Approval
 17  | [[iLife]]                                               | 6
-18  | [[Pile: A Self Organizing Notes App]]                   | 19
+
 20  | [[Havenly]]                                             | 4
 22  | [[Multiplayer Tamagotchi style Unity app]]              | 8
 23  | [[Math, But More]]                                      | 6
