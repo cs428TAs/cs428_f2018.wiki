@@ -38,7 +38,6 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 14  | [[Text Generation Playground]]                          | 2
 16  | [[Data Analytics Tool]]                                 | 3 Closed w/ Approval
 17  | [[iLife]]                                               | 6
-
 20  | [[Havenly]]                                             | 4
 22  | [[Multiplayer Tamagotchi style Unity app]]              | 8
 23  | [[Math, But More]]                                      | 6
