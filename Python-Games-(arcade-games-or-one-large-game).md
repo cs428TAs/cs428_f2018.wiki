@@ -19,3 +19,22 @@ Either that or build one larger game (For example, building many mario levels an
 - Joshua Stephens
 
 ## ORGANIZATION
+1. Project Manager (Josh Stephens)
+ - Complete weekly status report, resets every Friday at midnight
+ - Insure team is fulfilling their duties
+ - Facilitate communication between team members
+2. Chief Architect (Brandon Fry)
+ - Final say on project architecture and how systems interact
+ - Helps team members follow PEP-8 standards (python)
+3. QA (Stephen Cowley, Trent Folkman)
+ - Create automated tests on code functionality where possible
+ - Integration testing of systems
+ - User experience testing
+4. Backend Dev (Everyone)
+ - Game functionality, divide amongst coders by features
+ - Come up with tasks
+5. Frontend Dev (Dillon Astin)
+ - Game Menu
+ - Graphical APIs
+6. Research and Development (Joshua Campbell)
+ - Pygames research 
