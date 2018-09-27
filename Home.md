@@ -9,7 +9,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 ## Final Projects
 *#* | Project                                                 | # of individuals on team
 ----|---------------------------------------------------------|----------------------------
-1   | [[Python Games (arcade games or one large game)]]       | 6
+1   | [Python Games - Snakeden](https://github.com/Scowley4/Snakeden/wiki)      | 6
 2   | [GM Tools](https://github.com/litsters/GMTools/wiki)    | 5
 3   | [Employee Sorter: CLC Painting](https://github.com/jaerod95/clc-painting-server/wiki) | 5
 4   | [[Wacky compete-for-second-place multiplayer game]]     | 5
