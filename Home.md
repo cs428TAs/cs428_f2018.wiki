@@ -35,7 +35,6 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 11  | [[Game: Puzzle RPG Prototype]]                          | 11
 12  | [[ParkME: BYU's parking mitigation]]                    | 18
 13  | [[TrashTalk (Website for a startup)]]                   | 6
-14  | [[Text Generation Playground]]                          | 2
 16  | [[Data Analytics Tool]]                                 | 3 Closed w/ Approval
 17  | [[iLife]]                                               | 6
 22  | [[Multiplayer Tamagotchi style Unity app]]              | 8
