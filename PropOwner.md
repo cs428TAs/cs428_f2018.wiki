@@ -12,7 +12,7 @@ For DIY Property Owners who suffer from expensive and time consuming Property Ma
 - Vue.js 
 - SaaS
 
-### Individuals on Team
+## Individuals on Team
 - Brandon Derbidge
 - Austin Hwang
 - Autumn Chapman
@@ -25,3 +25,9 @@ This is an actual business idea I'm working on with some friends; therefore, no 
 
 ## Team Organization:
 https://github.com/ahwang2008/CS428/blob/master/Org%20Chart.pdf
+#### Responsibilites
+https://github.com/ahwang2008/CS428/blob/master/Organization%20Responsibilities.docx
+
+## Status Reports:
+####9/21-9/28:
+https://github.com/ahwang2008/CS428/blob/master/Status%20Reports/9-21_Status_Report.xlsx
