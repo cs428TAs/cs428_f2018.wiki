@@ -18,7 +18,6 @@ The idea for the application was developed by one of the international directors
 
 ## Team Organization
 
-***
-
 
 ## Status Reports
+![](https://github.com/dustintwatkins/CS428-Content/blob/master/Status-Reports/9.21-9.28.png)
