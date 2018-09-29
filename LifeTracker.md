@@ -37,6 +37,9 @@ LifeTracker is an app (we will code in Java for Android) that tracks purchases, 
     - Oversee and document automated tests
     - Oversee and document manual tests
 
+## Status Reports
+9/29: [Status Report 1](https://docs.google.com/spreadsheets/d/1FYNxiW7nOXecYzPL7AP-uQT1AvpVmSb3tGKgqnTwKv8/edit?usp=sharing)
+
 ## Link to Private Repo
 
 [LifeTracker](https://github.com/AlanMTuring/LifeTrackerRepo)
