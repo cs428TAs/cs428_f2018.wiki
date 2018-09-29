@@ -91,7 +91,7 @@ Synthesize the ideas of the developers and decide the high-level architecture of
 
 **Front End Developer and Git Chief:** implements the user interface based on the designs and specifications. Reviews pull requests to ensure compatibility, uniformity, and correctness. 
 
-**Front End Developer:**
+**Front End Developer:** implements the user interface based on the designs and specifications.  Provides useful documentation for all code produced.  Provides design feedback and helps in planning the Front End functionality.
 
 ## Team Members
 
