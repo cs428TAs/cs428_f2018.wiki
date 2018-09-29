@@ -19,3 +19,6 @@ This project is doable by the end of the semester. If there's ever been a time t
 6. Allison Walke
 7. Jay Davis
 8. Andrew Olson
+
+## Group Wiki
+https://github.com/Jegber/pile-note-app/wiki
