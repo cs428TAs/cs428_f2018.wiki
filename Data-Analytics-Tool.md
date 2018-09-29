@@ -17,7 +17,9 @@ The idea for the application was developed by one of the international directors
 3. Justin Behnke
 
 ## Team Organization
+![](https://github.com/dustintwatkins/CS428-Content/blob/master/Team-Organization/TeamOrg.png)
 
 
 ## Status Reports
+### 9/21/2018 - 9/28/2018
 ![](https://github.com/dustintwatkins/CS428-Content/blob/master/Status-Reports/9.21-9.28.png)
