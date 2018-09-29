@@ -83,7 +83,7 @@ Plan and organize the workflow for the project.  Work hard to ensure that obstac
 **Chief Architect & QA:**
 Synthesize the ideas of the developers and decide the high-level architecture of the application, the tools to be used and the standards that will guide development. Write integration tests and black box unit tests.
 
-**Backend API Developer:**
+**Backend API Developer:** Responsible for creating the architecture and the public interface of the Web API Server. This consists primarily of developing the adapters between HTTP requests and method calls to the Backend Middleware. This position has a heavy emphasis on security, primarily in the form of user input validation, but also involving user authentication and management of user permissions.
 
 **Backend Middleware Developer:**
 
