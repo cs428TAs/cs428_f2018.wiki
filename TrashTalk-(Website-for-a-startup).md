@@ -69,11 +69,16 @@ We need a website that is well built and can scale up to help customers use this
     * Probably will want to switch to a relational database, like MySQL or MariaDB
   * Switch to Vue or React
 
+## Status reports:
+
+[Status Report 1](https://drive.google.com/open?id=1tVyKj06c-P-MPFqZxn4qVR6YupNmVYG3seu5ipISqPY)
+
 ## Org Chart:
 
 ![Org Chart](http://mikeliddle.com/assets/OrgChart.png)
 
 **Project Manager:**
+Plan and organize the workflow for the project.  Work hard to ensure that obstacles are removed and that team members are able to accomplish the tasks they are given.  Interact with the company to refine and verify the specifications and product functionality.  Divide labor and responsibilities to help the project succeed.  Help out on whatever development needs extra man-power as needed.  Clarify and solidify project requirements.
 
 **Chief Architect & QA:**
 Synthesize the ideas of the developers and decide the high-level architecture of the application, the tools to be used and the standards that will guide development. Write integration tests and black box unit tests.
