@@ -25,7 +25,7 @@ This is an actual business idea I'm working on with some friends; therefore, no 
 
 ## Team Organization:
 https://github.com/ahwang2008/CS428/blob/master/Org%20Chart.pdf
-#### Responsibilites
+#### Responsibilites:
 https://github.com/ahwang2008/CS428/blob/master/Organization%20Responsibilities.docx
 
 ## Status Reports:
