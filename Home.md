@@ -12,7 +12,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 1   | [Python Games - Snakeden](https://github.com/Scowley4/Snakeden/wiki)      | 6
 2   | [GM Tools](https://github.com/litsters/GMTools/wiki)    | 5
 3   | [Employee Sorter: CLC Painting](https://github.com/jaerod95/clc-painting-server/wiki) | 5
-4   | [[Wacky compete-for-second-place multiplayer game]]     | 5
+4   | [Wacky compete-for-second-place multiplayer game](https://github.com/Tonwhirler/Fashionably-Late/wiki)     | 5
 5   | [[LifeTracker]] | 5
 6   | [Math, But More](https://github.com/a1994lex/math-but-more/wiki) | 6
 7   | [[PropOwner]]                                           | 6
