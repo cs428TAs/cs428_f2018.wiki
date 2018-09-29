@@ -9,16 +9,16 @@ This project is doable by the end of the semester. If there's ever been a time t
 
 [Evernote lost its CTO, CFO, CPO and HR head in the last month as it eyes another fundraise](https://techcrunch.com/2018/09/04/evernote-lost-its-cto-cfo-cpo-and-hr-head-in-the-last-month-as-it-eyes-another-fundraise/)
 
-## Assigned Members
+## Assigned Members, Org Chart
 
-1. Justin Egbert
-2. Benjamin Davis
-3. Clayton Kingsbury
-4. Andrew Gill
-5. Sam Beckett
-6. Allison Walke
-7. Jay Davis
-8. Andrew Olson
+1. Project Manager: Justin Egbert
+2. Chief Architect: Benjamin Davis
+3. Dev/Test: Clayton Kingsbury
+4. Dev: Andrew Gill
+5. Lead Dev: Sam Beckett
+6. Dev: Allison Walke
+7. Dev: Jay Davis
+8. Dev: Andrew Olson
 
 ## Group Wiki
 https://github.com/Jegber/pile-note-app/wiki
