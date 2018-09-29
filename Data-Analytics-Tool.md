@@ -15,3 +15,10 @@ The idea for the application was developed by one of the international directors
 1. Chris Bradshaw
 2. Dustin Watkins
 3. Justin Behnke
+
+## Team Organization
+
+***
+
+
+## Status Reports
