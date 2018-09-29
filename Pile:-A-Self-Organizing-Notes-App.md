@@ -22,3 +22,6 @@ This project is doable by the end of the semester. If there's ever been a time t
 
 ## Group Wiki
 https://github.com/Jegber/pile-note-app/wiki
+
+## Status Reports
+https://drive.google.com/open?id=14LSi7gisk2uAQkJ-O6mU-jJ7ZZtcS7nC
