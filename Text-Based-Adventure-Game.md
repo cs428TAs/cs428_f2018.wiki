@@ -18,22 +18,4 @@ Features:
 5. Kwan Ko
 6. Tyler Brady
 
-## Interested Individuals
-
-1. Connor Hewitt
-2. Finn Jameson
-3. Jonah Henderson
-4. Tyler Brady
-5. Jacob Huffaker
-6. Dillon Astin
-7. Joshua Stephens
-8. Benjamin Worlton
-9. Trent Folkman
-10. Abram Beazer
-11. Kwan Ko
-12. Jay Davis
-13. Joshua Campbell
-14. McKay Kerksiek
-15. Jacob Michaelis
-16. Shawn Li
-17. Curtis Oakley
+[Org Chart](https://drive.google.com/open?id=10_hlw6YwyhNzGu2Ab_7KXlsRwlqGOyNx)
