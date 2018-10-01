@@ -1,5 +1,7 @@
 # Employee Sorter: CLC Painting Proposal Project
 
+[Organization Chart](https://github.com/jaerod95/clc-painting-server/wiki/Org-Chart-and-Roles)
+
 ##### Worried about getting a job after college? Looking for real-world experience for your resume? Want to work on an awesome project, learn new skills, *and* make something awesome?? Look no further!!
 
 ![Image of Yaktocat](https://media.giphy.com/media/fdLR6LGwAiVNhGQNvf/giphy.gif)
