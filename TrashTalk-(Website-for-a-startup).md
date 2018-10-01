@@ -86,6 +86,7 @@ Synthesize the ideas of the developers and decide the high-level architecture of
 **Backend API Developer:** Responsible for creating the architecture and the public interface of the Web API Server. This consists primarily of developing the adapters between HTTP requests and method calls to the Backend Middleware. This position has a heavy emphasis on security, primarily in the form of user input validation, but also involving user authentication and management of user permissions.
 
 **Backend Middleware Developer:**
+Responsible for making sure that user and all related information are stored in a secure database. Also make sure that information can be retrieved in a timely fashion. Will be responsible for implementing the interface to the Web API in a manner that allows easy swapping of backend database should the need arise. 
 
 **UX/UI Designer and Developer:** making sure the User Interface is simple, clean and easy to use. Design and implement the layout so it works both in desktop and mobile environment. 
 
