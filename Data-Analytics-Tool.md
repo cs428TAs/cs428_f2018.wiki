@@ -56,6 +56,7 @@ Most important features to be implemented first
       skill each individual should be trained on
 
 4. What if Calculator
+
    **Leader:** Dustin W.
 
    **Brief Description:**
