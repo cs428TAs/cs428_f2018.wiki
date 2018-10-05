@@ -26,16 +26,15 @@ Most important featurs to be implemented first
 1. Salesforce Data Synchronizer
     
    Leader:  
-      Justin B.
+      * Justin B.
 
    Brief Description:
-      We need access to a client company's sales data stored in Salesforce.
+      * We need access to a client company's sales data stored in Salesforce.
       We need to map their data to our database and be able to query from Salesforce and
       store the pertinent data in our database.
 
     User Story:
-
-      A company will describe their sales pipeline and where they store that data
+      * A company will describe their sales pipeline and where they store that data
       and we can synchronize their information to our database so that we can query it
       from our database in a usable format.
 
