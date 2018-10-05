@@ -26,7 +26,7 @@ Most important featurs to be implemented first
 1. Salesforce Data Synchronizer
     
    Leader:  
-     Justin B.  
+      Justin B.  
 
    Brief Description:
       We need access to a client company's sales data stored in Salesforce.
