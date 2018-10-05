@@ -21,5 +21,9 @@ The idea for the application was developed by one of the international directors
 
 
 ## Status Reports
+### 9/29/2018 - 10/5/2018
+![](https://github.com/dustintwatkins/CS428-Content/blob/master/Status-Reports/9.29-10.5.png?raw=true)
+
 ### 9/21/2018 - 9/28/2018
 ![](https://github.com/dustintwatkins/CS428-Content/blob/master/Status-Reports/9.21-9.28.png)
+
