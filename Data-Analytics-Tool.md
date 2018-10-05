@@ -21,7 +21,7 @@ The idea for the application was developed by one of the international directors
 
 
 ## Requirements
-Most important featurs to be implemented first
+Most important features to be implemented first
 
 1. Salesforce Data Synchronizer
     
