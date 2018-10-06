@@ -19,6 +19,7 @@ Features:
 6. Tyler Brady
 
 [Org Chart](https://drive.google.com/file/d/1lda1EmXGbF36pMEBxntLuk0UTXZYWEha/view?usp=sharing)
-
+[Requirements](https://docs.google.com/document/d/1FOJWcHsz4n524v52sJhF0wTRvPJwIF_gAUpEgS_n5o4/edit?usp=sharing)
 ### Status Reports
 [Status Report 1](https://docs.google.com/spreadsheets/d/17Ho2KzeoiDbTIbAfbFkEc--Mb7Qy5LHNpnHYD7mOvY8/edit?usp=sharing)
+[Status Report 2](https://docs.google.com/spreadsheets/d/1CCZZ6Lieid4vBXNRZ65lYpLr7MSMkWF66VOsEPLse7c/edit?usp=sharing)
