@@ -33,7 +33,7 @@ https://github.com/ahwang2008/CS428/blob/master/Organization%20Responsibilities.
 https://github.com/ahwang2008/CS428/blob/master/Project%20Requirements.pdf
 
 ## Status Reports:
-#### 9/28-10/4:
+#### 9/28-10/5:
 https://github.com/ahwang2008/CS428/blob/master/Status%20Reports/9-28_Status_Report.xlsx
 #### 9/21-9/28:
 https://github.com/ahwang2008/CS428/blob/master/Status%20Reports/9-21_Status_Report.xlsx
