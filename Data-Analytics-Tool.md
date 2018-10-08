@@ -68,7 +68,7 @@ Most important features to be implemented first
 
     **User Story:**
       * A sales representative can view how much a training is worth if they
-      become proficient at it.
+      become proficient at that skill.
 
 ## Status Reports
 ### 9/29/2018 - 10/5/2018
