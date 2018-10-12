@@ -11,15 +11,29 @@ We need a website that is well built and can scale up to help customers use this
 
 #### Front-End
 * Secure Log-in screen
+    * Error notification on invalid attempts
 * Map view of containers
+    * See wireframes
 * List view of containers and current status
+    * See wireframes
+    * List will show user-friendly name and fill-level
 * **All pages must be mobile friendly**
 
 #### Back-End
 * Persistent Users
+    * User must have unique ID
+    * User must have a password in the DB
 * Authentication endpoint
+    * Secure way to send Username and password and get a token back
+    * Token is then used for future authentication until expiration
+    * Look into Flask's built-in sessions
 * Container endpoint
+    * Must be authenticated
+    * User can only access their company's container information
+    * General endpoint returns a list of summarized data
 * Migrate current sensor data from firebase to Amazon RDS
+    * Setup RDS instance and endpoint
+    * Setup table structures to match current sensor data schema
 
 ### Version 0.1:
 
@@ -34,7 +48,6 @@ We need a website that is well built and can scale up to help customers use this
 ### Version 1.0:
 
 #### Front-End
-* Editable list of sensors
 * Editable list of users for admin-role users
 * Editable list of routes
 * User settings page
@@ -42,10 +55,19 @@ We need a website that is well built and can scale up to help customers use this
 
 #### Back-End
 * Settings endpoint
-* Sensor endpoint
 * User endpoint
+    * General information on User(name, email, contact, etc)
+    * User Role
 * Role-based resource access control
+    * Difference between admin users and normal users
+    * Admins can access users endpoint, users can only access their own
+    * Admins can edit containers, normal users can only view
 * Automated Alerts
+
+### Demos
+
+11/11/2018 - Version 0 (stretch goal of Version 0.1)
+12/09/2018 - Version 0.1 (with as much of Version 1.0 as possible)
 
 ***
 
