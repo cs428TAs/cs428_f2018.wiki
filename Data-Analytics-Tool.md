@@ -19,6 +19,8 @@ The idea for the application was developed by one of the international directors
 ## Team Organization
 ![](https://github.com/dustintwatkins/CS428-Content/blob/master/Team-Organization/TeamOrg.png)
 
+## Gant & Pert Charts
+![](https://github.com/dustintwatkins/CS428-Content/blob/master/PERT%20%26%20GANT/Gant.png)
 
 ## Requirements
 Most important features to be implemented first
