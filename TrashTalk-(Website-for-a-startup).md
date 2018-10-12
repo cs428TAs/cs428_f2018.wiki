@@ -76,6 +76,11 @@ We need a website that is well built and can scale up to help customers use this
 
 1. [Status Report 1](https://drive.google.com/open?id=1tVyKj06c-P-MPFqZxn4qVR6YupNmVYG3seu5ipISqPY)
 2. [Status Report 2](https://docs.google.com/spreadsheets/d/1WGfN7mOBMsOuHEmAKyczFufJiyBvZvWx4PuaJuA6c3A/edit?usp=sharing)
+3. [Status Report 3](https://docs.google.com/spreadsheets/d/1Mb68OVltrR8PmVaskBpUdZIXouTWium2nfCFnwYZTYc/edit?usp=sharing)
+
+## PERT/Gantt charts
+
+* [Gantt Chart](https://docs.google.com/spreadsheets/d/1cL4AqlakKrsczNa2jdzAe2mt8lXowx1iSD_1mmiBSTU/edit?usp=sharing)
 
 ## Org Chart:
 
