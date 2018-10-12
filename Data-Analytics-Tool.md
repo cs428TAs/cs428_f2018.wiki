@@ -21,7 +21,7 @@ The idea for the application was developed by one of the international directors
 
 ## Gant & Pert Charts
 ![](https://github.com/dustintwatkins/CS428-Content/blob/master/PERT%20%26%20GANT/Gant.png)
-
+![](https://github.com/dustintwatkins/CS428-Content/blob/master/PERT%20&%20GANT/Pert.png?raw=true)
 ## Requirements
 Most important features to be implemented first
 
