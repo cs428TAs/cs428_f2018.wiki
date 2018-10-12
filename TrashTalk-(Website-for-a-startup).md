@@ -67,6 +67,7 @@ We need a website that is well built and can scale up to help customers use this
 ### Demos
 
 11/11/2018 - Version 0 (stretch goal of Version 0.1)
+
 12/09/2018 - Version 0.1 (with as much of Version 1.0 as possible)
 
 ***
