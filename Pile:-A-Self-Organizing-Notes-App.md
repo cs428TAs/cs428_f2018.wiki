@@ -28,5 +28,7 @@ https://drive.google.com/open?id=14LSi7gisk2uAQkJ-O6mU-jJ7ZZtcS7nC
 
 ## Documents
 UML: https://www.lucidchart.com/invitations/accept/eb366b35-e688-45d3-9e68-ae96b64199a3
+
 PERT Chart: https://www.lucidchart.com/invitations/accept/3e3f54cd-1d75-4f04-b90e-4883b395451b
+
 GANTT Chart: https://docs.google.com/spreadsheets/d/1n3IUjLSdmj2uLDVNr2_dW07USAVlHTjtynesUTiGF2g/edit?usp=sharing
