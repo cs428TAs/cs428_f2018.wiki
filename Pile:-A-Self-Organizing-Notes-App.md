@@ -24,7 +24,7 @@ This project is doable by the end of the semester. If there's ever been a time t
 https://github.com/Jegber/pile-note-app/wiki
 
 ## Status Reports
-https://drive.google.com/open?id=14LSi7gisk2uAQkJ-O6mU-jJ7ZZtcS7nC
+https://drive.google.com/open?id=1u7RFZKxgDbn3qYKNdvAFn9xL5ZBZi2pc
 
 ## Documents
 UML: https://www.lucidchart.com/invitations/accept/eb366b35-e688-45d3-9e68-ae96b64199a3
