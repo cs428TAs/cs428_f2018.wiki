@@ -32,8 +32,9 @@ https://github.com/ahwang2008/CS428/blob/master/Organization%20Responsibilities.
 #### Project Requirements:
 https://github.com/ahwang2008/CS428/blob/master/Project%20Requirements.pdf
 #### Gantt Chart:
-
+https://github.com/ahwang2008/CS428/blob/master/Gantt%20Chart.pdf
 #### Pert Chart:
+https://github.com/ahwang2008/CS428/blob/master/Pert%20Chart.pdf
 
 ## Status Reports:
 #### 10/5-10/12:
