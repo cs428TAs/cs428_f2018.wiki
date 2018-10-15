@@ -38,7 +38,9 @@ LifeTracker is an app (we will code in Java for Android) that tracks purchases, 
     - Oversee and document manual tests
 
 ## Charts
+
 [PERT Chart](https://github.com/AlanMTuring/LifeTrackerRepo/blob/master/PERT%20Chart.pdf)
+
 [Gantt Chart](https://docs.google.com/spreadsheets/d/1Q6T0hEjnvHqFhjaHvuJ3fo0HUKDYmJYnNObDiS69SAg/edit?usp=sharing)
 
 ## Status Reports
