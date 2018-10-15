@@ -35,5 +35,52 @@ Features:
 ## Architecture
 
 `
-code
+Map.json
+
+{
+  "start": "candle_room",
+  "end": "dusty_cave",
+  "connections": [
+    {
+      "areaId": "candle_room",
+      "connects": [
+        {
+          "toAreaId": "lonely_hideout",
+          "traversableName": "Wooden Door",
+          "description": "An old wooden door",
+          "requiredItemIds": []
+        }
+      ]
+    },
+    {
+      "areaId": "lonely_hideout",
+      "connects": [
+        {
+          "toAreaId": "candle_room",
+          "traversableName": "Metal Door",
+          "description": "A shiny metal door",
+          "requiredItemIds": []
+        },
+        {
+          "toAreaId": "dusty_cave",
+          "traversableName": "Ladder",
+          "description": "A wooden ladder",
+          "requiredItemIds": ["hidden_key"]
+        }
+      ]
+    },
+    {
+      "areaId": "dusty_cave",
+      "connects": [
+        {
+          "toAreaId": "lonely_hideout",
+          "traversableName": "Hatch",
+          "description": "A hatch in the ground",
+          "requiredItemIds": ["hidden_key"]
+        }
+      ]
+    }
+  ]
+}
+
 `
