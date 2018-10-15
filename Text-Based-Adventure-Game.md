@@ -35,7 +35,7 @@ Features:
 ## Architecture
 
 ```
-Map.json
+Example Map.json
 
 {
   "start": "candle_room",
@@ -82,4 +82,56 @@ Map.json
     }
   ]
 }
+```
+
+```
+Example Areas.json
+
+[
+  {
+    "id": "candle_room",
+    "name": "The Candle Room",
+    "description": "The room is empty except for a candle. You can see a doorway.",
+    "items": ["candle_stick"]
+  },
+  {
+    "id": "lonely_hideout",
+    "name": "The Lonely Hideout",
+    "description": "You see an empty bedroll and a dead campfire. You see a hole in the ground in the corner of the room.",
+    "items": ["bedroll", "hidden_key"]
+  },
+  {
+    "id": "dusty_cave",
+    "name": "The Dusty Cave",
+    "description": "The cave is dark, wet, and cold. You smell trees and fresh air just around the corner...",
+    "items": []
+  }
+]
+
+```
+
+```
+Example Items.json
+
+[
+  {
+    "id": "candle_stick",
+    "description": "just an ordinary candle stick",
+    "pickupable": true,
+    "action_triggers": ["candle"]
+  },
+  {
+    "id": "bedroll",
+    "description": "You look inside the bed and find a mysterious key...",
+    "pickupable": false,
+    "action_triggers": ["bed", "bedroll"]
+  },
+  {
+    "id": "hidden_key",
+    "description": "The key is in the shape of a pumpkin ...",
+    "pickupable": true,
+    "action_triggers": ["key"]
+  }
+]
+
 ```
