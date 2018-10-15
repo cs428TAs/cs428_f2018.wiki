@@ -31,3 +31,9 @@ Features:
 [Status Report 2](https://docs.google.com/spreadsheets/d/1CCZZ6Lieid4vBXNRZ65lYpLr7MSMkWF66VOsEPLse7c/edit?usp=sharing)
 
 [Status Report 3](https://docs.google.com/spreadsheets/d/15tJn4LUkT45PbKAMalQPoJytFy2DhOCQQrmSAwhOMH0/edit?usp=sharing)
+
+## Architecture
+
+`
+code
+`
