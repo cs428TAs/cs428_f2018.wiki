@@ -38,12 +38,12 @@ Features:
 Example Map.json
 
 {
-  "start": "candle_room",
-  "end": "dusty_cave",
-  "connections": [
+  "startAreaId": "candle_room",
+  "endAreaId": "dusty_cave",
+  "connectionList": [
     {
       "areaId": "candle_room",
-      "connects": [
+      "traversables": [
         {
           "toAreaId": "lonely_hideout",
           "traversableName": "Wooden Door",
@@ -54,7 +54,7 @@ Example Map.json
     },
     {
       "areaId": "lonely_hideout",
-      "connects": [
+      "traversables": [
         {
           "toAreaId": "candle_room",
           "traversableName": "Metal Door",
@@ -71,7 +71,7 @@ Example Map.json
     },
     {
       "areaId": "dusty_cave",
-      "connects": [
+      "traversables": [
         {
           "toAreaId": "lonely_hideout",
           "traversableName": "Hatch",
@@ -87,51 +87,66 @@ Example Map.json
 ```
 Example Areas.json
 
-[
-  {
+{
+  "areas":
+  [
+    {
     "id": "candle_room",
     "name": "The Candle Room",
     "description": "The room is empty except for a candle. You can see a doorway.",
-    "items": ["candle_stick"]
-  },
-  {
+    "itemIds": [
+      "candle_stick"
+    ]
+    },
+    {
     "id": "lonely_hideout",
     "name": "The Lonely Hideout",
     "description": "You see an empty bedroll and a dead campfire. You see a hole in the ground in the corner of the room.",
-    "items": ["bedroll", "hidden_key"]
-  },
-  {
+    "itemIds": [
+      "bedroll",
+      "hidden_key"
+    ]
+    },
+    {
     "id": "dusty_cave",
     "name": "The Dusty Cave",
     "description": "The cave is dark, wet, and cold. You smell trees and fresh air just around the corner...",
-    "items": []
-  }
-]
-
+    "itemIds": []
+    }
+  ]
+}
 ```
 
 ```
 Example Items.json
 
-[
-  {
-    "id": "candle_stick",
-    "description": "just an ordinary candle stick",
-    "pickupable": true,
-    "action_triggers": ["candle"]
-  },
-  {
-    "id": "bedroll",
-    "description": "You look inside the bed and find a mysterious key...",
-    "pickupable": false,
-    "action_triggers": ["bed", "bedroll"]
-  },
-  {
-    "id": "hidden_key",
-    "description": "The key is in the shape of a pumpkin ...",
-    "pickupable": true,
-    "action_triggers": ["key"]
-  }
-]
-
+{
+  "items": [
+    {
+      "id": "candle_stick",
+      "description": "just an ordinary candle stick",
+      "pickupable": true,
+      "action_triggers": [
+        "candle"
+      ]
+    },
+    {
+      "id": "bedroll",
+      "description": "You look inside the bed and find a mysterious key...",
+      "pickupable": false,
+      "action_triggers": [
+        "bed",
+        "bedroll"
+      ]
+    },
+    {
+      "id": "hidden_key",
+      "description": "The key is in the shape of a pumpkin ...",
+      "pickupable": true,
+      "action_triggers": [
+        "key"
+      ]
+    }
+  ]
+}
 ```
