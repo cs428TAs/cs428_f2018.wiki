@@ -20,7 +20,7 @@ The idea for the application was developed by one of the international directors
 ![](https://github.com/dustintwatkins/CS428-Content/blob/master/Team-Organization/TeamOrg.png)
 
 ## Architecture and Design
-![](https://github.com/dustintwatkins/CS428-Content/Requirements/RedactedDataAnalyticsArchitecture.pdf)
+![](https://github.com/dustintwatkins/CS428-Content/blob/master/Requirements/RedactedDataAnalyticsToolDiagram.png?raw=true)
 
 ## Gant & Pert Charts
 ![](https://github.com/dustintwatkins/CS428-Content/blob/master/PERT%20%26%20GANT/Gant.png)
@@ -76,6 +76,9 @@ Most important features to be implemented first
       become proficient at that skill.
 
 ## Status Reports
+### 10/13/2018 - 10/19/2018
+![](https://github.com/dustintwatkins/CS428-Content/blob/master/Status-Reports/10.13-10.19.png)
+
 ### 10/6/2018 - 10/12/2018
 ![](https://github.com/dustintwatkins/CS428-Content/blob/master/Status-Reports/10.6-10.12.png)
 
