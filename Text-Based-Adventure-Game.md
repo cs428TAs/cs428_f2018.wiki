@@ -25,6 +25,9 @@ Features:
 [PERT Chart](https://drive.google.com/file/d/1ABXm24bkfqXz2AJxWk0_hhOQHfxNoXj0/view?usp=sharing)
 
 [Gantt Chart](https://docs.google.com/spreadsheets/d/1_4hbsbpHOz0A3jXsBzUNZYKFzhLNUKvOwBHZfEHR-bI/edit?usp=sharing)
+
+[Project Architecture](https://docs.google.com/document/d/1ZVFXtLmg0xzgGk5aOTbLhapYF-uWJQfu32XsnI015iQ/edit?usp=sharing)
+
 ### Status Reports
 [Status Report 1](https://docs.google.com/spreadsheets/d/17Ho2KzeoiDbTIbAfbFkEc--Mb7Qy5LHNpnHYD7mOvY8/edit?usp=sharing)
 
@@ -151,3 +154,4 @@ Example Items.json
   ]
 }
 ```
+[Project Architecture](https://docs.google.com/document/d/1ZVFXtLmg0xzgGk5aOTbLhapYF-uWJQfu32XsnI015iQ/edit?usp=sharing)
