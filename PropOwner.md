@@ -37,7 +37,7 @@ https://github.com/ahwang2008/CS428/blob/master/Gantt%20Chart.pdf
 https://github.com/ahwang2008/CS428/blob/master/Pert%20Chart.pdf
 
 ## Status Reports:
-####10/12-10/19:
+#### 10/12-10/19:
 https://github.com/ahwang2008/CS428/blob/master/Status%20Reports/10-19_Status_Report.xlsx
 #### 10/5-10/12:
 https://github.com/ahwang2008/CS428/blob/master/Status%20Reports/10-12_Status_Report.xlsx
