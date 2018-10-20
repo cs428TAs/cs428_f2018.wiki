@@ -35,6 +35,7 @@ https://github.com/ahwang2008/CS428/blob/master/Project%20Requirements.pdf
 https://github.com/ahwang2008/CS428/blob/master/Gantt%20Chart.pdf
 #### Pert Chart:
 https://github.com/ahwang2008/CS428/blob/master/Pert%20Chart.pdf
+#### Architecture & Design Documents:
 
 ## Status Reports:
 #### 10/12-10/19:
