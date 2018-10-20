@@ -84,6 +84,9 @@ We need a website that is well built and can scale up to help customers use this
 * [PERT Chart](http://mikeliddle.com/assets/TrashTalkPERT.pdf) please excuse the pdf format, MS Project exports weird.
 * [Project File](http://mikeliddle.com/assets/TrashTalk.mpp) - this will download the project file.
 
+## Architecture/Design
+[TrashTalk Architecture & Design](https://github.com/cs428TAs/cs428_f2018/wiki/TrashTalk-Architecture-&-Design)
+
 ## Org Chart:
 
 ![Org Chart](http://mikeliddle.com/assets/OrgChart.png)
