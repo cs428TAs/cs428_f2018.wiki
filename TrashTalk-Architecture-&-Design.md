@@ -70,7 +70,7 @@ The purpose of this document is to provide a description of the design and archi
 
 ## Restful API
 
-- Endpoints follow the scheme: /api/v<major>.<minor>/<resource>/[parameters]
+- Endpoints follow the scheme: /api/v[major].[minor]/[resource]/[parameters]
 - Until the MVP if finished, only the minor version is changed.
 - After release, changes breaking changes update the major version. Non-breaking additions update the minor version.
 
