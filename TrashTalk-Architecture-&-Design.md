@@ -57,10 +57,14 @@ The purpose of this document is to provide a description of the design and archi
 
 ## Technologies & Standards
 
-- Vue-CLI
-- Vue Router
-- Served with Apache HTTPd.
+- [Vue-CLI](https://cli.vuejs.org/)
+- [Vue Router](https://router.vuejs.org/)
 - [Vue Style Guide](https://vuejs.org/v2/style-guide/)
+
+## Challenges
+
+- Google Maps + Vue integration
+- Making route editing mobile friendly
 
 # Server
 
@@ -99,7 +103,19 @@ Middleware's purpose is to avoid duplicate code between resources.
 
 ## Database Plugins
 
-Database plugins allow the data storage to be changed simply. The only data manipulation that occurs in database plugins is to return data in the format expected by the resource. Database plugin methods return a dictionary or throw an error.
+Database plugins allow the data storage to be changed simply. The only data manipulation that occurs in database plugins is to return data in the format expected by the resource. Database plugin methods return a dictionary or throw an error. The database plugin for each resource is set in the application configuration.
+
+This is an example of how a resource uses the database plugin:
+
+```python
+from flask import current_app
+...
+current_app.db("containers").all({
+  'company': company
+})
+```
+
+*`containers` and `company` are merely example arguments.
 
 ## Data Structure
 
@@ -148,3 +164,8 @@ Route: {
 - [Apache HTTPd](https://httpd.apache.org/)
 - [Amazon EC2](https://aws.amazon.com/ec2)
 - [PEP 8 Python Style Guide](https://www.python.org/dev/peps/pep-0008/)
+- [Particle.io](https://www.particle.io/)
+
+## Challenges
+
+- Authenticating Particle.io (OAuth2)
