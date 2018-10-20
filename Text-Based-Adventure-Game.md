@@ -32,6 +32,7 @@ Features:
 
 [Status Report 3](https://docs.google.com/spreadsheets/d/15tJn4LUkT45PbKAMalQPoJytFy2DhOCQQrmSAwhOMH0/edit?usp=sharing)
 
+[Status Report 4](https://docs.google.com/spreadsheets/d/1O6pRQ5mZtKWzVirz7cyYx17FJV7ZEoJ2jpKbjeZWbnA/edit?usp=sharing)
 ## Architecture
 
 ```
