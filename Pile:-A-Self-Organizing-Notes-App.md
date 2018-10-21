@@ -27,8 +27,10 @@ https://github.com/Jegber/pile-note-app/wiki
 https://drive.google.com/open?id=1u7RFZKxgDbn3qYKNdvAFn9xL5ZBZi2pc
 
 ## Documents
-UML: https://www.lucidchart.com/invitations/accept/eb366b35-e688-45d3-9e68-ae96b64199a3
+[Mockups](https://drive.google.com/drive/folders/1GW9AYd6-9MrSXOmZLt81q3M7MjotzT9c?usp=sharing)
 
-PERT Chart: https://www.lucidchart.com/invitations/accept/2966f8fe-d42a-486d-baab-63fc876fda4a
+[UML](https://www.lucidchart.com/invitations/accept/eb366b35-e688-45d3-9e68-ae96b64199a3)
 
-GANTT Chart: https://docs.google.com/spreadsheets/d/1n3IUjLSdmj2uLDVNr2_dW07USAVlHTjtynesUTiGF2g/edit?usp=sharing
+[PERT Chart](https://www.lucidchart.com/invitations/accept/2966f8fe-d42a-486d-baab-63fc876fda4a)
+
+[GANTT Chart](https://docs.google.com/spreadsheets/d/1n3IUjLSdmj2uLDVNr2_dW07USAVlHTjtynesUTiGF2g/edit?usp=sharing)
