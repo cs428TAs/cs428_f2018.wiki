@@ -82,7 +82,7 @@ We need a website that is well built and can scale up to help customers use this
 ## PERT/Gantt charts
 
 * [Gantt Chart](https://docs.google.com/spreadsheets/d/1cL4AqlakKrsczNa2jdzAe2mt8lXowx1iSD_1mmiBSTU/edit?usp=sharing)
-* [PERT Chart](http://mikeliddle.com/assets/TrashTalkPERT.pdf) please excuse the pdf format, MS Project exports weird.
+* [PERT Chart](http://mikeliddle.com/assets/TrashTalkPERT.pdf) please excuse the pdf format, MS Project exports wierd.
 * [Project File](http://mikeliddle.com/assets/TrashTalk.mpp) - this will download the project file.
 
 ## Architecture/Design
