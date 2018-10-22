@@ -115,7 +115,7 @@ Body: Empty
 #### Conatiners
 
 ##### GET /v0.0/containers
-Description: Retrieves all the contains owned by the authenticated user's company\
+Description: Retrieves all the containers owned by the authenticated user's company\
 Role: Company administrator\
 
 _Successful response_:\
