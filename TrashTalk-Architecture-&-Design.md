@@ -82,6 +82,105 @@ The purpose of this document is to provide a description of the design and archi
 - Flask decorators on the Flask application and resource methods cause middleware to be run before or after certain requests.
 - Resources are unaware of the database implementation being used.
 
+### Resources/Endpoints
+
+#### Auth
+
+##### POST /v0.0/auth
+
+Description: Logs in a user\
+Role: None\
+Request body:
+```
+{
+  "username": "user", <--required
+  "password": "password" <--required
+}
+```
+_Successful Response_:\
+Status: 200\
+Cookies: Flask session\
+Body: Empty
+
+##### DELETE /v0.0/auth
+Description: Logs out a user\
+Role: Any\
+Request body: Empty
+
+_Successful response_:\
+Status: 200\
+Cookies: None\
+Body: Empty
+
+#### Conatiners
+
+##### GET /v0.0/containers
+Description: Retrieves all the contains owned by the authenticated user's company\
+Role: Company administrator\
+
+_Successful response_:\
+Status: 200\
+Cookies: Flask session\
+Body:
+```
+{
+  "data": [
+    {
+      "id": string,
+      "name": string,,
+      "level": float,
+      "updated": int,
+      "location": {
+        "lat": float,
+        "lon": float
+      },
+      "sensors": [
+        {
+          "id": string,
+          "name": string
+        },
+        ...
+      ]
+    },
+    ...
+  ]
+}
+```
+
+##### GET /v0.0/container/\<id:string\>
+Description: Retrieves the container with the specified ID\
+Role: Company administrator (of the company that owns the container)
+
+_Success response_:\
+Status: 200\
+Cookies: Flask session\
+Body:
+```
+{
+  data: {
+    id: string,
+    name: string,
+    level: float,
+    updated: int,
+    location: {
+      "lat": float,
+      "lon": float
+    },
+    sensors: [
+      {
+        id: string,
+        name:string
+      }
+    ]
+  }
+}
+```
+
+#### Reports
+
+##### POST /v0.0/report
+The protocol for this endpoint is determined by Particle.io.
+
 ### Middleware
 
 Middleware's purpose is to avoid duplicate code between resources.
@@ -141,6 +240,15 @@ Container: {
   name: string,
   location: Location,
   level: float
+},
+Sensor: {
+   id: UUID,
+   name: string
+},
+Report: {
+   sensor: UUID,
+   time: Timestamp,
+   fill: float
 },
 Location: {
   id: UUID,
