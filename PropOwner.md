@@ -36,7 +36,7 @@ https://github.com/ahwang2008/CS428/blob/master/Gantt%20Chart.pdf
 #### Pert Chart:
 https://github.com/ahwang2008/CS428/blob/master/Pert%20Chart.pdf
 #### Architecture & Design Documents:
-https://github.com/bderbidge/prop-owner/wiki/Architecture-&-Design
+https://github.com/bderbidge/428/wiki/Architecture-&-Design
 
 ## Status Reports:
 #### 10/12-10/19:
