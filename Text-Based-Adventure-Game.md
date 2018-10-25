@@ -35,7 +35,7 @@ Features:
 
 [Status Report 4](https://docs.google.com/spreadsheets/d/1O6pRQ5mZtKWzVirz7cyYx17FJV7ZEoJ2jpKbjeZWbnA/edit?usp=sharing)
 
-[Status Report 5[(https://drive.google.com/open?id=1yJWigc8hC04iM6ULO9d79KtCnpwisSpl81HeNFYnY9Q)
+[Status Report 5](https://docs.google.com/spreadsheets/d/1yJWigc8hC04iM6ULO9d79KtCnpwisSpl81HeNFYnY9Q/edit?usp=sharing)
 ## Architecture
 
 [Project Architecture Document](https://docs.google.com/document/d/1ZVFXtLmg0xzgGk5aOTbLhapYF-uWJQfu32XsnI015iQ/edit?usp=sharing)
