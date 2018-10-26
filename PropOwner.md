@@ -38,7 +38,7 @@ https://github.com/ahwang2008/CS428/blob/master/Pert%20Chart.pdf
 #### Architecture & Design Documents:
 https://github.com/bderbidge/428/wiki/Architecture-&-Design
 #### Testing Plan:
-
+https://docs.google.com/document/d/1SuyNwjIOpBO0EBsrVW2hZ4xdhpr0ljRan72PqfQEv64/edit?usp=sharing
 
 ## Status Reports:
 #### 10/12-10/19:
