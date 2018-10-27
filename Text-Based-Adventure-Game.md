@@ -26,6 +26,8 @@ Features:
 
 [Gantt Chart](https://docs.google.com/spreadsheets/d/1_4hbsbpHOz0A3jXsBzUNZYKFzhLNUKvOwBHZfEHR-bI/edit?usp=sharing)
 
+[Test Plan](https://docs.google.com/document/d/1Ugw99vt6Jj-VCSytBzUi-RG6bFcVOYppvrrNbsMP2TY/edit?usp=sharing)
+
 ### Status Reports
 [Status Report 1](https://docs.google.com/spreadsheets/d/17Ho2KzeoiDbTIbAfbFkEc--Mb7Qy5LHNpnHYD7mOvY8/edit?usp=sharing)
 
