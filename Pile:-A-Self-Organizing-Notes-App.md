@@ -34,3 +34,5 @@ https://drive.google.com/open?id=1u7RFZKxgDbn3qYKNdvAFn9xL5ZBZi2pc
 [PERT Chart](https://www.lucidchart.com/invitations/accept/2966f8fe-d42a-486d-baab-63fc876fda4a)
 
 [GANTT Chart](https://docs.google.com/spreadsheets/d/1n3IUjLSdmj2uLDVNr2_dW07USAVlHTjtynesUTiGF2g/edit?usp=sharing)
+
+[Test Plan](https://docs.google.com/document/d/17-WlDt3ozcaynI73bvQT7PYc7gFChxlQBJvZ1oVYD1Y/edit?usp=sharing)
