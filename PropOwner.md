@@ -41,6 +41,8 @@ https://github.com/bderbidge/428/wiki/Architecture-&-Design
 https://docs.google.com/document/d/1SuyNwjIOpBO0EBsrVW2hZ4xdhpr0ljRan72PqfQEv64/edit?usp=sharing
 
 ## Status Reports:
+#### 10/19-10/26:
+https://github.com/ahwang2008/CS428/blob/master/Status%20Reports/10-26_Status_Report.xlsx
 #### 10/12-10/19:
 https://github.com/ahwang2008/CS428/blob/master/Status%20Reports/10-19_Status_Report.xlsx
 #### 10/5-10/12:
