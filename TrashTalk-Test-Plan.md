@@ -11,6 +11,10 @@ The purpose of this document is to describe the minimum testing policy that will
 - By default, Selenium tests will only wait five seconds for a page to render. This time limit can be adjusted on a page-by-page basis as deemed necessary by at least two team members.
 - This semester, there will be no automated testing for load caused by concurrent requests.
 
+### User Acceptance Testing
+
+- One week before each demonstration, TrashTalk owners will use the application and report any undesired or missing behaviors.
+
 ## Client
 
 ### Component Tests
