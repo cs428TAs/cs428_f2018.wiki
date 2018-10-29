@@ -60,6 +60,8 @@ The purpose of this document is to describe the minimum testing policy that will
   - The username field should contain the previous input after failed login attempts.
   - The password field should be reset after failed login attempts.
   - A successful login attempt should navigate to /overview.
+  - The submit button should be disabled if the username or password field do not meet the minimum character requirements. Otherwise, the submit button should be enabled.
+    - Notably, the submit button should become disabled if, after an edit, the username or password field no longer meet the minimum character requirements.
 - /overview
   - There should be a map element, a table element and navigation.
   - If there is not at least one table entry, there should be an error message.
@@ -89,12 +91,10 @@ The purpose of this document is to describe the minimum testing policy that will
 - POST /auth
   - Valid credentials should result in a 200 response.
   - Invalid credentials should result in a 401 response and an error message.
-  - The submit button should be disabled if the username or password field do not meet the minimum character requirements. Otherwise, the submit button should be enabled.
-    - Notably, the submit button should become disabled if, after an edit, the username or password field no longer meet the minimum character requirements.
 - GET /containers
   - Only authenticated users can retrieve containers.
-  - Only containers owned with the user's company should be returned.
-  - All containers owned with the user's company should be returned.
+  - Only containers owned by the user's company should be returned.
+  - All containers owned by the user's company should be returned.
 - GET /routes
   - Only authenticated users can retrieve routes.
   - Only routes owned by the user's company should be returned.
