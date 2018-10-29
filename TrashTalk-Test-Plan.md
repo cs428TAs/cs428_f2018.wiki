@@ -57,7 +57,7 @@ The purpose of this document is to describe the minimum testing policy that will
 
 - /login
   - Errors should be updated after each failed login attempt.
-  - The username field should container the previous input after failed login attempts.
+  - The username field should contain the previous input after failed login attempts.
   - The password field should be reset after failed login attempts.
   - A successful login attempt should navigate to /overview.
 - /overview
