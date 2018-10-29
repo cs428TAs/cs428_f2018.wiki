@@ -35,18 +35,13 @@ The idea for the application was developed by one of the international directors
 
 ## Status Reports
 
-### 10/19/2018 - 10/26/2018
-![](https://github.com/dustintwatkins/CS428-Content/blob/master/Status-Reports/10:19-10:26.png)
+[10/19/2018 - 10/26/2018](https://github.com/dustintwatkins/CS428-Content/blob/master/Status-Reports/10:19-10:26.png)
 
-### 10/13/2018 - 10/19/2018
-![](https://github.com/dustintwatkins/CS428-Content/blob/master/Status-Reports/10.13-10.19.png)
+[10/13/2018 - 10/19/2018](https://github.com/dustintwatkins/CS428-Content/blob/master/Status-Reports/10.13-10.19.png)
 
-### 10/6/2018 - 10/12/2018
-![](https://github.com/dustintwatkins/CS428-Content/blob/master/Status-Reports/10.6-10.12.png)
+[10/6/2018 - 10/12/2018](https://github.com/dustintwatkins/CS428-Content/blob/master/Status-Reports/10.6-10.12.png)
 
-### 9/29/2018 - 10/5/2018
-![](https://github.com/dustintwatkins/CS428-Content/blob/master/Status-Reports/9.29-10.5.png?raw=true)
+[9/29/2018 - 10/5/2018](https://github.com/dustintwatkins/CS428-Content/blob/master/Status-Reports/9.29-10.5.png?raw=true)
 
-### 9/21/2018 - 9/28/2018
-![](https://github.com/dustintwatkins/CS428-Content/blob/master/Status-Reports/9.21-9.28.png)
+[9/21/2018 - 9/28/2018](https://github.com/dustintwatkins/CS428-Content/blob/master/Status-Reports/9.21-9.28.png)
 
