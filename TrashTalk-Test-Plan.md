@@ -42,6 +42,7 @@ The purpose of this document is to describe the minimum testing policy that will
 - Functions that alter state must be pure functions.
 
 #### Specific Wrappers
+
 - Container List
   - Adding containers to the state (pagination) should not delete the previously-added containers.
   - If a null reference is passed, the reference should not be added to the containers.
@@ -51,6 +52,8 @@ The purpose of this document is to describe the minimum testing policy that will
 
 - Selenium tests will be written to test for the presence of all elements that should be rendered regardless of dynamic data.
 - Output that depends upon dynamic data will be tested manually by the implementer and the reviewer.
+
+#### Specific Pages
 
 - /login
   - Errors should be updated after each failed login attempt.
@@ -80,3 +83,22 @@ The purpose of this document is to describe the minimum testing policy that will
 ### Integration Tests
 - The QA lead will write tests for every endpoint of the HTTP API.
 - While Flask is being used, PyTest and the Flask application test client will be used to test HTTP endpoints.
+
+#### Specific Endpoints
+
+- POST /auth
+  - Valid credentials should result in a 200 response.
+  - Invalid credentials should result in a 401 response and an error message.
+  - The submit button should be disabled if the username or password field do not meet the minimum character requirements. Otherwise, the submit button should be enabled.
+    - Notably, the submit button should become disabled if, after an edit, the username or password field no longer meet the minimum character requirements.
+- GET /containers
+  - Only authenticated users can retrieve containers.
+  - Only containers owned with the user's company should be returned.
+  - All containers owned with the user's company should be returned.
+- GET /routes
+  - Only authenticated users can retrieve routes.
+  - Only routes owned by the user's company should be returned.
+  - All routes owned by the user's company should be returned.
+- POST/PUT /route
+  - Only authenticated users can create routes.
+  - Routes may only have containers owned by the user's company.
