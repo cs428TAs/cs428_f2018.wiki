@@ -89,6 +89,9 @@ We need a website that is well built and can scale up to help customers use this
 ## Architecture/Design
 [TrashTalk Architecture & Design](https://github.com/cs428TAs/cs428_f2018/wiki/TrashTalk-Architecture-&-Design)
 
+## Test Plan
+[TrashTalk Test Plan](https://github.com/cs428TAs/cs428_f2018/wiki/TrashTalk-Test-Plan)
+
 ## Org Chart:
 
 ![Org Chart](http://mikeliddle.com/assets/OrgChart.png)
