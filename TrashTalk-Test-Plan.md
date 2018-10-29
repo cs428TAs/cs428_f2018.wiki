@@ -1,6 +1,6 @@
-## General
+The purpose of this document is to describe the minimum testing policy that will be followed by the developers of the TrashTalk web client and a high-level description of the tests to be written.
 
-The purpose of this document is to describe the minimum testing policy that will be followed by the developers of the TrashTalk web client.
+## General
 
 ### Code Reviews
 
@@ -20,15 +20,54 @@ The purpose of this document is to describe the minimum testing policy that will
 - Since the HTML output of a component usually cannot be predicted before the component is implemented, component tests will be written after implementation.
 - Component tests will be written by the implementer of the component, unless another person agrees to write the tests.
 
+#### Specific Components
+
+- Login
+  - If no props are passed, an empty login form should be rendered.
+  - If errors are passed, the errors should be displayed along with the login form.
+    - Characters that might not be interpreted as text in error messages are escaped.
+  - If a username is passed, it should be the default value in the username field of the form.
+  - Other props should be ignored.
+- Container List / Detailed Container List
+  - If an empty containers array is passed, a message should appear.
+  - If a container is missing a field, the other fields and containers should render correctly.
+  - Passed errors should be displayed in the appropriate locations.
+  - Errors in date conversion should be handled gracefully.
+- Detailed Container List
+  - If a sensor is missing a field, the other fields and sensors should render correctly.
+
 ### State Tests
 
 - Every function that alters a component's state will have unit tests that test whether, given a current state and input, the resultant state is expected.
 - Functions that alter state must be pure functions.
 
+#### Specific Wrappers
+- Container List
+  - Adding containers to the state (pagination) should not delete the previously-added containers.
+  - If a null reference is passed, the reference should not be added to the containers.
+  - Errors that are not container-specific should be added to the component's errors, not the containers.
+
 ### Browser Tests
 
 - Selenium tests will be written to test for the presence of all elements that should be rendered regardless of dynamic data.
 - Output that depends upon dynamic data will be tested manually by the implementer and the reviewer.
+
+- /login
+  - Errors should be updated after each failed login attempt.
+  - The username field should container the previous input after failed login attempts.
+  - The password field should be reset after failed login attempts.
+  - A successful login attempt should navigate to /overview.
+- /overview
+  - There should be a map element, a table element and navigation.
+  - If there is not at least one table entry, there should be an error message.
+  - Clicking the Containers link should navigate to /containers.
+  - Clicking Log Out should navigate to /login.
+- /containers
+  - There should be a table element and navigation.
+  - If there is not at least one table entry, there should be an error message.
+  - Clicking a table entry should cause there to be an unhidden sensor entry below.
+  - Clicking the Overview link should navigate to /overview.
+  - Clicking Log Out should navigate to /login.
 
 ## Server
 
