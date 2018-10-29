@@ -16,6 +16,9 @@ The idea for the application was developed by one of the international directors
 2. Dustin Watkins
 3. Justin Behnke
 
+## Test Plan
+[Test Plan](https://github.com/dustintwatkins/CS428-Content/blob/master/Requirements/TestPlan.md)
+
 ## Team Organization
 ![](https://github.com/dustintwatkins/CS428-Content/blob/master/Team-Organization/TeamOrg.png)
 
