@@ -76,6 +76,7 @@ Most important features to be implemented first
       become proficient at that skill.
 
 ## Status Reports
+![](https://github.com/dustintwatkins/CS428-Content/blob/master/Status-Reports/10:19-10:26.png)
 ### 10/13/2018 - 10/19/2018
 ![](https://github.com/dustintwatkins/CS428-Content/blob/master/Status-Reports/10.13-10.19.png)
 
