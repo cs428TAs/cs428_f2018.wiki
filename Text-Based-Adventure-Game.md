@@ -57,6 +57,7 @@ Example Map.json
           "traversableName": "Wooden Door",
           "description": "An old wooden door",
           "traversableActionString": "You open the door and go through.",
+          "inRoomDescription": "You can see a Wooden Door.",
           "requiredItemIds": []
         }
       ]
@@ -66,16 +67,18 @@ Example Map.json
       "traversables": [
         {
           "toAreaId": "candle_room",
-          "traversableName": "Metal Door",
+          "traversableName": "Wooden Door",
           "description": "A shiny metal door",
           "traversableActionString": "The handle of the door is ice cold. You pull it open and go through.",
+          "inRoomDescription": "You see a Wooden Door leading to a room with a candle.",
           "requiredItemIds": []
         },
         {
           "toAreaId": "dusty_cave",
           "traversableName": "Ladder",
           "description": "A wooden ladder",
-          "traversableActionString": "The ladder creaks as you begin to ascend. You pull yourself up.",
+          "traversableActionString": "The ladder creaks as you begin to ascend. You pull yourself up and come through a Hatch.",
+          "inRoomDescription": "There is an old wooden Ladder that seems to go up forever.",
           "requiredItemIds": ["hidden_key"]
         }
       ]
@@ -88,6 +91,7 @@ Example Map.json
           "traversableName": "Hatch",
           "description": "A hatch in the ground",
           "traversableActionString": "You pull the hatch open and jump down.",
+          "inRoomDescription": "There is a Hatch on the ground with a wooden Ladder leading down to The Lonely Hideout.",
           "requiredItemIds": ["hidden_key"]
         }
       ]
@@ -105,7 +109,7 @@ Example Areas.json
     {
     "id": "candle_room",
     "name": "The Candle Room",
-    "description": "The room is empty except for a candle. You can see a doorway.",
+    "description": "The room is very plain and mostly empty.",
     "itemIds": [
       "candle_stick"
     ]
@@ -113,7 +117,7 @@ Example Areas.json
     {
     "id": "lonely_hideout",
     "name": "The Lonely Hideout",
-    "description": "You see an empty bedroll and a dead campfire. You see a hole in the ground in the corner of the room.",
+    "description": "The room smells like popcorn, but you only see a table without a microwave.. How concerning.",
     "itemIds": [
       "bedroll",
       "hidden_key"
@@ -138,6 +142,7 @@ Example Items.json
       "id": "candle_stick",
       "description": "just an ordinary candle stick",
       "pickupable": true,
+      "inRoomDescription": "There is a candle stick lying on the ground. It seems to have a slight glow although it is not lit.",
       "action_triggers": [
         "candle"
       ]
@@ -146,6 +151,7 @@ Example Items.json
       "id": "bedroll",
       "description": "You look inside the bed and find a mysterious key...",
       "pickupable": false,
+      "inRoomDescription": "Although covered in dirt, you notice an empty bedroll at your feet.",
       "action_triggers": [
         "bed",
         "bedroll"
@@ -155,6 +161,7 @@ Example Items.json
       "id": "hidden_key",
       "description": "The key is in the shape of a pumpkin ...",
       "pickupable": true,
+      "inRoomDescription": "On the table you see an odd looking key.",
       "action_triggers": [
         "key"
       ]
