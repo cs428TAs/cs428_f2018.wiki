@@ -20,7 +20,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 9   | [[Data Analytics Tool]]                                 | 3
 10  | [ParkME: BYU's parking mitigation](https://github.com/michaeldboyd/ParkMe/wiki)                    | 9
 11   | [[Social Media for Family Events]]                      | 2
-12 | [[TrashTalk (Website for a startup)]] | 6
+12 | [[TrashTalk (Website for a startup)]] | 7
 13  | [[Text Based Adventure Game]]                           | 6
 14  | [[Pile: A Self Organizing Notes App]]                   | 8
 
