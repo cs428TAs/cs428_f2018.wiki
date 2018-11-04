@@ -54,6 +54,8 @@ LifeTracker is an app (we will code in Java for Android) that tracks purchases, 
 
 10/27: [Status Report 5](https://docs.google.com/spreadsheets/d/1knla4beQN7DXmPA6Sq7MHCytsiLZNp7JZ7MCzxTSCpk/edit?usp=sharing)
 
+11/3: [Status Report 6](https://docs.google.com/spreadsheets/d/1WYGt_24E-MPz9uWKXaD8DHVY3688RNKUKBxXtMaUP3I/edit?usp=sharing)
+
 ## Link to Private Repo
 
 [LifeTracker](https://github.com/AlanMTuring/LifeTrackerRepo)
