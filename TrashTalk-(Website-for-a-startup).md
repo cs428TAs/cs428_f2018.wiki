@@ -82,6 +82,10 @@ We need a website that is well built and can scale up to help customers use this
 6. [Status Report 6](https://docs.google.com/spreadsheets/d/1hwRes4evCF4beBQCQ__0uwpRZ_oyENcP0F527GfOlRc/edit?usp=sharing)
 7. [Status Report 7](https://docs.google.com/spreadsheets/d/17A42fcchXWgKNZNC83VEo5c4tIwkzWlw5LhuQNBPlP8/edit?usp=sharing)
 
+## Demo
+
+[link](http://ec2-18-188-233-167.us-east-2.compute.amazonaws.com/)
+
 ## PERT/Gantt charts
 
 * [Gantt Chart](https://docs.google.com/spreadsheets/d/1cL4AqlakKrsczNa2jdzAe2mt8lXowx1iSD_1mmiBSTU/edit?usp=sharing)
