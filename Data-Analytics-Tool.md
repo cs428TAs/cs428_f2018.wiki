@@ -8,7 +8,8 @@ The idea for the application was developed by one of the international directors
 * React
 * APEX
 * AWS
-* PSQL
+* PostgreSQL
+* Jest/Enzyme
 
 ## Team members
 
