@@ -176,6 +176,38 @@ Body:
 }
 ```
 
+#### Routes
+
+##### GET /v0.0/routes
+Description: Retrieves all the routes owned by the authenticated user's company.\
+Role: Company Administrator
+
+_Successful response:_\
+Status: 200\
+Body:
+```
+[
+  {
+    "id": string,
+    "driver": string,
+    "containers": [
+      {
+        "id": string,
+        "name": string,
+        "level": float,
+        "updated": int,
+        "location": {
+          "lat": float,
+          "lon": float
+        }
+      },
+      ...
+    ]
+  },
+  ...
+]
+```
+
 #### Reports
 
 ##### POST /v0.0/report
