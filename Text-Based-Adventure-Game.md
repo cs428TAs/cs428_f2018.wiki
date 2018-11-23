@@ -40,6 +40,14 @@ Features:
 [Status Report 5](https://docs.google.com/spreadsheets/d/1yJWigc8hC04iM6ULO9d79KtCnpwisSpl81HeNFYnY9Q/edit?usp=sharing)
 
 [Status Report 6](https://docs.google.com/spreadsheets/d/1g5Crx9k7jOH4XFJpl0KvToLDQGgdXp6s8Two9a7h3VY/edit?usp=sharing)
+
+[Status Report 7](https://docs.google.com/spreadsheets/d/1kUhGZPObyqe0t83QVL7nJs4aEfjcUmx5jqzWAgAOOPY/edit?usp=sharing)
+
+[Status Report 8](https://docs.google.com/spreadsheets/d/1qvlXyRYAs9OOh3zvebQR6RfAvQP00tV-Mh1yHDEMq5U/edit?usp=sharing)
+
+[Status Report 9](https://docs.google.com/spreadsheets/d/1SOWrDzMJJZRbYPkiLR5Yat-Y329F5JwmUuFaHoQ9_V4/edit?usp=sharing)
+
+[Status Report 10]()
 ## Architecture
 
 [Project Architecture Document](https://docs.google.com/document/d/1ZVFXtLmg0xzgGk5aOTbLhapYF-uWJQfu32XsnI015iQ/edit?usp=sharing)
