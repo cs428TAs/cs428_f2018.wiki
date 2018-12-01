@@ -82,6 +82,8 @@ We need a website that is well built and can scale up to help customers use this
 6. [Status Report 6](https://docs.google.com/spreadsheets/d/1hwRes4evCF4beBQCQ__0uwpRZ_oyENcP0F527GfOlRc/edit?usp=sharing)
 7. [Status Report 7](https://docs.google.com/spreadsheets/d/17A42fcchXWgKNZNC83VEo5c4tIwkzWlw5LhuQNBPlP8/edit?usp=sharing)
 8. [Status Report 8](https://docs.google.com/spreadsheets/d/1lmkdkFPAzBoWZErLZZcbzapGUWTFHzxq5HbAXcT62Ng/edit?usp=sharing)
+9. [Status Report 9](https://docs.google.com/spreadsheets/d/1dOdQ1VGNWsIfKKod66gCzjN-YDmEn_4JyClJpVaBBUQ/edit?usp=sharing)
+
 ## Demo
 
 [Nov. 12 Demo](http://ec2-18-188-233-167.us-east-2.compute.amazonaws.com/)
