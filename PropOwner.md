@@ -21,7 +21,7 @@ For DIY Property Owners who suffer from expensive and time consuming Property Ma
 - David Corey
 
 #### Disclaimer:
-This is an actual business idea I'm working on with some friends; therefore, since we are Brandon's friends, 50% equity or ownership will be offered for working on this project. In addition, I do want to enter this idea into the app competitions here at BYU and will split any winnings that come from the competition with the members of the team.
+This is an actual business idea I'm working on with some friends; therefore, since all team members are Brandon's friends, 50% equity or ownership will be offered for working on this project. In addition, I do want to enter this idea into the app competitions here at BYU and will split any winnings that come from the competition with the members of the team.
 
 ## Team Deliverables:
 
