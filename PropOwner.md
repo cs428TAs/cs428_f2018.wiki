@@ -21,7 +21,7 @@ For DIY Property Owners who suffer from expensive and time consuming Property Ma
 - David Corey
 
 #### Disclaimer:
-This is an actual business idea I'm working on with some friends; therefore, no equity or ownership will be offered for working on this project. However, I do want to enter this idea into the app competitions here at BYU and will split any winnings that come from the competition with the members of the team.
+This is an actual business idea I'm working on with some friends; therefore, since we are Brandon's friends, 50% equity or ownership will be offered for working on this project. In addition, I do want to enter this idea into the app competitions here at BYU and will split any winnings that come from the competition with the members of the team.
 
 ## Team Deliverables:
 
@@ -41,6 +41,8 @@ https://github.com/bderbidge/428/wiki/Architecture-&-Design
 https://docs.google.com/document/d/1SuyNwjIOpBO0EBsrVW2hZ4xdhpr0ljRan72PqfQEv64/edit?usp=sharing
 
 ## Status Reports:
+#### 11/30-12/7:
+
 #### 11/23-11/30:
 https://github.com/ahwang2008/CS428/blob/master/Status%20Reports/11-30_Status_Report.xlsx
 #### 11/9-11/16:
