@@ -88,6 +88,7 @@ We need a website that is well built and can scale up to help customers use this
 ## Demo
 
 [Nov. 12 Demo](http://ec2-18-188-233-167.us-east-2.compute.amazonaws.com/)
+
 [Dec. 8 Demo](http://ec2-18-188-233-167.us-east-2.compute.amazonaws.com/)
 
 ## PERT/Gantt charts
