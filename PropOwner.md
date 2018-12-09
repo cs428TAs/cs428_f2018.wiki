@@ -32,9 +32,9 @@ https://github.com/ahwang2008/CS428/blob/master/Organization%20Responsibilities.
 #### Project Requirements:
 https://docs.google.com/document/d/1zBXox-DzqvhtJJX3qQUAP-Y1apnF7tG1i3OMnaeoWyQ/edit?usp=sharing
 #### Gantt Chart:
-https://github.com/ahwang2008/CS428/blob/master/PropOwner-Gantt-chart.pdf
+https://github.com/ahwang2008/CS428/blob/master/charts/PropOwner-Gantt-chart.pdf
 #### Pert Chart:
-https://github.com/ahwang2008/CS428/blob/master/Pert%20Chart.jpeg
+https://github.com/ahwang2008/CS428/blob/master/charts/Pert%20Chart.pdf
 #### Architecture & Design Documents:
 https://github.com/bderbidge/428/wiki/Architecture-&-Design
 #### Testing Plan:
@@ -42,7 +42,7 @@ https://docs.google.com/document/d/1SuyNwjIOpBO0EBsrVW2hZ4xdhpr0ljRan72PqfQEv64/
 
 ## Status Reports:
 #### 11/30-12/7:
-
+https://github.com/ahwang2008/CS428/blob/master/Status%20Reports/12-7_Status_Report.xlsx
 #### 11/23-11/30:
 https://github.com/ahwang2008/CS428/blob/master/Status%20Reports/11-30_Status_Report.xlsx
 #### 11/9-11/16:
