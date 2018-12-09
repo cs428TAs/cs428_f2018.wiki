@@ -35,6 +35,7 @@ The idea for the application was developed by one of the international directors
 [Requirements](https://github.com/dustintwatkins/CS428-Content/blob/master/Requirements/requirements.txt)
 
 ## Status Reports
+[12/1/2018 - 12/7/2018](https://github.com/justinleebehnke/familyTreeSite/blob/master/12-7SR.png?raw=true)
 
 [11/23/2018 - 11/30/2018](https://github.com/dustintwatkins/CS428-Content/blob/master/Status-Reports/11.23-11.30.png?raw=true)
 
