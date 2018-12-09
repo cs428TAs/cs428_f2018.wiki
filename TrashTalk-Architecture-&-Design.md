@@ -123,28 +123,26 @@ Status: 200\
 Cookies: Flask session\
 Body:
 ```
-{
-  "data": [
-    {
-      "id": string,
-      "name": string,,
-      "level": float,
-      "updated": int,
-      "location": {
-        "lat": float,
-        "lon": float
-      },
-      "sensors": [
-        {
-          "id": string,
-          "name": string
-        },
-        ...
-      ]
+[
+  {
+    "id": string,
+    "name": string,,
+    "level": float,
+    "updated": int,
+    "location": {
+      "lat": float,
+      "lon": float
     },
-    ...
-  ]
-}
+    "sensors": [
+      {
+        "id": string,
+        "name": string
+      },
+      ...
+    ]
+  },
+  ...
+]
 ```
 
 ##### GET /v0.0/container/\<id:string\>
@@ -157,22 +155,20 @@ Cookies: Flask session\
 Body:
 ```
 {
-  data: {
-    id: string,
-    name: string,
-    level: float,
-    updated: int,
-    location: {
-      "lat": float,
-      "lon": float
-    },
-    sensors: [
-      {
-        id: string,
-        name:string
-      }
-    ]
-  }
+  id: string,
+  name: string,
+  level: float,
+  updated: int,
+  location: {
+    "lat": float,
+    "lon": float
+  },
+  sensors: [
+    {
+      id: string,
+      name:string
+    }
+  ]
 }
 ```
 
