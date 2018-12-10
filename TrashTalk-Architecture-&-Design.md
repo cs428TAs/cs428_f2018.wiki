@@ -99,7 +99,6 @@ Request body:
 ```
 _Successful Response_:\
 Status: 200\
-Cookies: Flask session\
 Body: Empty
 
 ##### DELETE /v0.0/auth
@@ -109,7 +108,6 @@ Request body: Empty
 
 _Successful response_:\
 Status: 200\
-Cookies: None\
 Body: Empty
 
 #### Conatiners
@@ -120,7 +118,6 @@ Role: Company administrator\
 
 _Successful response_:\
 Status: 200\
-Cookies: Flask session\
 Body:
 ```
 [
@@ -151,7 +148,6 @@ Role: Company administrator (of the company that owns the container)
 
 _Success response_:\
 Status: 200\
-Cookies: Flask session\
 Body:
 ```
 {
@@ -174,7 +170,7 @@ Body:
 
 #### Routes
 
-##### GET /v0.0/routes
+##### GET /v0.1/routes
 Description: Retrieves all the routes owned by the authenticated user's company.\
 Role: Company Administrator
 
@@ -185,7 +181,7 @@ Body:
 [
   {
     "id": string,
-    "driver": string,
+    "name": string,
     "containers": [
       {
         "id": string,
@@ -203,6 +199,78 @@ Body:
   ...
 ]
 ```
+
+##### POST /v0.1/route
+Description: Create a route that will be owned by the authenticated user's company.\
+Role: Company Administrator\
+Request body:
+```
+{
+  "name": string,
+  "containers": [string]
+}
+```
+_Successful response:_\
+Status: 200\
+Body:
+```
+{
+  "id":string,
+  "name": string,
+  "containers": [
+    {
+      "id": string,
+      "name": string,
+      "level": float,
+      "updated": int,
+      "location": {
+        "lat": float,
+        "lon": float
+      }
+    },
+    ...
+  ]
+}
+```
+##### PUT /v0.1/route/\<id:string\>
+Description: Edit an existing route.\
+Role: Company Administrator\
+Request body:
+```
+{
+  "name": string,
+  "containers": [string] 
+}
+```
+_Successful response:_\
+Status: 200\
+Body:
+```
+{
+  "name": string,
+  "containers": [
+    {
+      "id": string,
+      "name": string,
+      "level": float,
+      "updated": int,
+      "location": {
+        "lat": float,
+        "lon": float
+      }
+    },
+    ...
+  ]
+}
+```
+##### DELETE /v0.1/route/\<id:string\>
+Description: Delete a route.\
+Role: Company Administrator\
+Request body: Empty
+
+_Successful response:_\
+Status: 200\
+Body: Empty
 
 #### Reports
 
